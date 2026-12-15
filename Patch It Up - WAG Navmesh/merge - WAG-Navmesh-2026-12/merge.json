@@ -1,0 +1,319 @@
+{
+  "name": "WAG-Navmesh-2026-12",
+  "filename": "WAG-Navmesh-2026-12.esp",
+  "method": "Clobber",
+  "loadOrder": [
+    "FalloutNV.esm",
+    "DeadMoney.esm",
+    "HonestHearts.esm",
+    "OldWorldBlues.esm",
+    "LonesomeRoad.esm",
+    "GunRunnersArsenal.esm",
+    "Fallout3.esm",
+    "Anchorage.esm",
+    "ThePitt.esm",
+    "BrokenSteel.esm",
+    "PointLookout.esm",
+    "Zeta.esm",
+    "TaleOfTwoWastelands.esm",
+    "YUPTTW.esm",
+    "Long15Reloaded.esm",
+    "MMDD.esm",
+    "SuspiciousMinds.esm",
+    "FixerUpper.esp",
+    "RaceToTheBottom.esm",
+    "OpenStripMonorailTTW.esm",
+    "Mojave Scenery Overhaul.esm",
+    "NewHooverDam.esm",
+    "Vikki and Vance Improvements.esm",
+    "NVInteriors_Core.esm",
+    "MojaveArchive.esm",
+    "d20Strip.esm",
+    "TGDCIO.esm",
+    "ZionTrail-NV.esp",
+    "Trooper Uncut.esm",
+    "NavmeshOverhaul.esm",
+    "MetroCars.esp",
+    "Haunted Casino.esm",
+    "DCAnniversary.esm",
+    "DMsGreatKhansCulture.esm",
+    "DryWellsReloaded.esm",
+    "ZionTrail.esm",
+    "AnotherInteriorMod.esm",
+    "Lively 188.esm",
+    "TGMIO.esm",
+    "YUPTTW - Navmesh Overhaul.esp",
+    "Trooper's Uncut Merge - Navmesh Overhaul.esp",
+    "Mojave Scenery Overhaul - Navmesh Overhaul.esp",
+    "Trooper's Uncut Merge - Mojave Scenery Overhaul.esp",
+    "TGMIO - Navmesh Overhaul.esp",
+    "DC Anniversary Navmesh Fixes.esp",
+    "DC Anniversary - TGDCIO.esp",
+    "Real Open Strip - Navmesh Overhaul.esp",
+    "Open Strip Monorail- Navmesh Overhaul.esp",
+    "Open Strip Monorail - TGMIO - Navmesh Overhaul.esp",
+    "Lively 188 - Navmesh Overhaul.esp",
+    "Lively 188 - Mojave Scenery Overhaul.esp",
+    "Lively 188 - Mojave Scenery Overhaul - Navmesh Overhaul.esp",
+    "Lively 188 - Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp",
+    "NV Interiors Re-Remastered - Navmesh Fixes.esp",
+    "NV Interiors Re-Remastered - Navmesh Overhaul.esp",
+    "Trooper's Uncut Merge - NV Interiors Re-Remastered.esp",
+    "NV Interiors Re-Remastered - Mojave Scenery Overhaul.esp",
+    "NV Interiors Re-Remastered - Mojave Scenery Overhaul - Trooper's Uncut Merge.esp",
+    "NV Interiors Re-Remastered - Mojave Merchants and Desert Dealers.esp",
+    "Another Interior Mod - TTW.esp",
+    "Another Interior Mod - DC Anniversary.esp",
+    "New Hoover Dam - Navmesh Overhaul.esp",
+    "Vikki and Vance Improvements - Navmesh Overhaul.esp",
+    "Dry Wells Reloaded Navmesh Fixes.esp",
+    "Long 15 Reloaded - Navmesh Overhaul.esp",
+    "Zion Trail NV - Mojave Scenery Overhaul.esp",
+    "Mojave Archive - Navmesh Overhaul.esp",
+    "Mojave Archive - Mojave Scenery Overhaul.esp",
+    "DM's Great Khans Culture - Mojave Scenery Overhaul.esp",
+    "Mojave Merchants and Desert Dealers - Navmesh Overhaul.esp",
+    "Mojave Merchants and Desert Dealers - Trooper's Uncut Merge.esp",
+    "Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp",
+    "Fixer Upper - Navmesh Overhaul.esp",
+    "Fixer Upper - Mojave Scenery Overhaul.esp",
+    "Haunted Casino - Navmesh Overhaul.esp",
+    "Trooper's Uncut Merge - Haunted Casino.esp",
+    "Race to the Bottom - Trooper's Uncut Merge.esp",
+    "Race to the Bottom - Mojave Scenery Overhaul.esp",
+    "Suspicious Minds - Navmesh Overhaul.esp",
+    "Suspicious Minds - Mojave Scenery Overhaul.esp",
+    "Suspicious Minds - Mojave Scenery Overhaul - Navmesh Overhaul.esp",
+    "Metro Cars - Navmesh Fixes.esp"
+  ],
+  "archiveAction": "Extract",
+  "buildMergedArchive": false,
+  "useGameLoadOrder": true,
+  "handleFaceData": true,
+  "handleVoiceData": true,
+  "handleBillboards": true,
+  "handleStringFiles": true,
+  "handleTranslations": true,
+  "handleIniFiles": true,
+  "handleDialogViews": true,
+  "copyGeneralAssets": false,
+  "customMetadata": {},
+  "dateBuilt": "2026-12-15T16:34:52.843Z",
+  "plugins": [
+    {
+      "filename": "YUPTTW - Navmesh Overhaul.esp",
+      "hash": "38c06a9b8cdee51c4f09213fc29faab8",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Trooper's Uncut Merge - Navmesh Overhaul.esp",
+      "hash": "723d82dbfadd86365f9c6e61a65f28a6",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Mojave Scenery Overhaul - Navmesh Overhaul.esp",
+      "hash": "29dc88ce092d2aaa7efcc187875fba32",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Trooper's Uncut Merge - Mojave Scenery Overhaul.esp",
+      "hash": "2617ec58164eba23ad0a95af05a581d7",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "TGMIO - Navmesh Overhaul.esp",
+      "hash": "6f44eb9b4e125e370d6007e72d178151",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "DC Anniversary Navmesh Fixes.esp",
+      "hash": "9932aa4e56ef92648478a08e37b247a1",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "DC Anniversary - TGDCIO.esp",
+      "hash": "e963553574dbf410960225cc3c2ad698",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Real Open Strip - Navmesh Overhaul.esp",
+      "hash": "b075147642ea50b8fe0384511b2f3b35",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Open Strip Monorail- Navmesh Overhaul.esp",
+      "hash": "a3bccb09da0fc122c1bc8c4c325f0cfb",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Open Strip Monorail - TGMIO - Navmesh Overhaul.esp",
+      "hash": "9b955b5a47f3215743bac5483caf4453",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Lively 188 - Navmesh Overhaul.esp",
+      "hash": "3009d17b2c9dd93d6574605b623332c6",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Lively 188 - Mojave Scenery Overhaul.esp",
+      "hash": "2a5f0579c8023d69dff11a98bfa229ac",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Lively 188 - Mojave Scenery Overhaul - Navmesh Overhaul.esp",
+      "hash": "193e7dc6c1cd4ca256757779dbf72fcc",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Lively 188 - Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp",
+      "hash": "e0108ca60e20893c77e0e54555f71cf5",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "NV Interiors Re-Remastered - Navmesh Fixes.esp",
+      "hash": "a65f1333f26b9153c650be5f6b6ed9f3",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "NV Interiors Re-Remastered - Navmesh Overhaul.esp",
+      "hash": "ba78ba774f34403152b67bc2f0a1787c",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Trooper's Uncut Merge - NV Interiors Re-Remastered.esp",
+      "hash": "575b5db6f65f8a260a64962a56a42c1b",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "NV Interiors Re-Remastered - Mojave Scenery Overhaul.esp",
+      "hash": "fc330bae8e77661d56e778e1a71133eb",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "NV Interiors Re-Remastered - Mojave Scenery Overhaul - Trooper's Uncut Merge.esp",
+      "hash": "2d6c919dba413d22771036372fac4601",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "NV Interiors Re-Remastered - Mojave Merchants and Desert Dealers.esp",
+      "hash": "9742ad1152e32bf64b947006d32f5b0d",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Another Interior Mod - TTW.esp",
+      "hash": "71aeddab05d0c6ecf34e4ce73d0b3859",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Another Interior Mod - DC Anniversary.esp",
+      "hash": "937d7efb8de51936d52f2aa3bf8ad7a1",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "New Hoover Dam - Navmesh Overhaul.esp",
+      "hash": "e044ac90a0ff83f3d4bafc02919a6dd4",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Vikki and Vance Improvements - Navmesh Overhaul.esp",
+      "hash": "d6a4900c5d80657d05b01d4ec705c537",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Dry Wells Reloaded Navmesh Fixes.esp",
+      "hash": "30dd571a5dafd0a52626eaa42004fd52",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Long 15 Reloaded - Navmesh Overhaul.esp",
+      "hash": "5ed3333cef400154576dc763437b0e1a",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Zion Trail NV - Mojave Scenery Overhaul.esp",
+      "hash": "b62a9d79ae1e49fc28a1b976e1cf73e5",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Mojave Archive - Navmesh Overhaul.esp",
+      "hash": "3be4e584949eda5cea63e7487ac820d4",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Mojave Archive - Mojave Scenery Overhaul.esp",
+      "hash": "14a3862597d9912b66761334355a6672",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "DM's Great Khans Culture - Mojave Scenery Overhaul.esp",
+      "hash": "a09708115dd7a48751a288c635df5475",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Mojave Merchants and Desert Dealers - Navmesh Overhaul.esp",
+      "hash": "dad879f209d2505927406d4ddd2700e2",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Mojave Merchants and Desert Dealers - Trooper's Uncut Merge.esp",
+      "hash": "7e0d61ceafa73eb635c12086a8f14183",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp",
+      "hash": "2cc8b8ad5ba05117392071df429945c0",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Fixer Upper - Navmesh Overhaul.esp",
+      "hash": "c08197541c844aede19d7330fb8c04a5",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Fixer Upper - Mojave Scenery Overhaul.esp",
+      "hash": "0c270f9a1aeaa2204471dd605c16cc1a",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Haunted Casino - Navmesh Overhaul.esp",
+      "hash": "1b25d04c026ae7cda61337deb8b83ef2",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Trooper's Uncut Merge - Haunted Casino.esp",
+      "hash": "7b9f87d2a5bcf59286497da24e27197f",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Race to the Bottom - Trooper's Uncut Merge.esp",
+      "hash": "90acc74c8fc491ee56eeba9ec1937a00",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Race to the Bottom - Mojave Scenery Overhaul.esp",
+      "hash": "accf3954fc766e1e9a5d744f15f87d6c",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Suspicious Minds - Navmesh Overhaul.esp",
+      "hash": "68d05edc3a7db30c0254d69e3f2bf8b4",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Suspicious Minds - Mojave Scenery Overhaul.esp",
+      "hash": "9ca7c4c58e1bf2322575825439bd7d5c",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Suspicious Minds - Mojave Scenery Overhaul - Navmesh Overhaul.esp",
+      "hash": "a2f5a8266bf2527f0c6e9716045fe0b9",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    },
+    {
+      "filename": "Metro Cars - Navmesh Fixes.esp",
+      "hash": "9a802457f5bfb0a8346f188f93dba8b0",
+      "dataFolder": "F:\\SteamLibrary\\steamapps\\common\\Fallout New Vegas\\data\\"
+    }
+  ]
+}

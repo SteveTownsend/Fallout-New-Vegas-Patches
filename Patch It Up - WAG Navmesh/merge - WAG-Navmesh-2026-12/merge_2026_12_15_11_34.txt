@@ -1,0 +1,1480 @@
+================================================================================
+Session started at Tue Dec 15 2026 11:34:36 GMT-0500 (Eastern Standard Time)
+
+
+Building merge WAG-Navmesh-2026-12
+Merge Folder: F:\Wasteland Adventure Guide\WAG - Beta 2026-12\zEdit\merges\WAG-Navmesh-2026-12
+Merge Method: Clobber
+Unloading plugins
+Loading resources from Fallout - Invalidation.bsa
+Loading resources from Fallout - Textures.bsa
+Loading resources from Fallout - Textures2.bsa
+Loading resources from Fallout - Meshes.bsa
+Loading resources from Fallout - Voices1.bsa
+Loading resources from Fallout - Sound.bsa
+Loading resources from Fallout - Misc.bsa
+Loading resources from Update.bsa
+Loading resources from DeadMoney - Main.bsa
+Loading resources from DeadMoney - Sounds.bsa
+Loading resources from HonestHearts - Main.bsa
+Loading resources from HonestHearts - Sounds.bsa
+Loading resources from OldWorldBlues - Main.bsa
+Loading resources from OldWorldBlues - Sounds.bsa
+Loading resources from LonesomeRoad - Main.bsa
+Loading resources from LonesomeRoad - Sounds.bsa
+Loading resources from GunRunnersArsenal - Main.bsa
+Loading resources from GunRunnersArsenal - Sounds.bsa
+Loading resources from Fallout3 - MenuVoices.bsa
+Loading resources from Fallout3 - Meshes.bsa
+Loading resources from Fallout3 - Sound.bsa
+Loading resources from Fallout3 - Textures.bsa
+Loading resources from Fallout3 - Voices.bsa
+Loading resources from Anchorage - Main.bsa
+Loading resources from Anchorage - Sounds.bsa
+Loading resources from ThePitt - Main.bsa
+Loading resources from ThePitt - Sounds.bsa
+Loading resources from BrokenSteel - Main.bsa
+Loading resources from BrokenSteel - Sounds.bsa
+Loading resources from PointLookout - Main.bsa
+Loading resources from PointLookout - Sounds.bsa
+Loading resources from Zeta - Main.bsa
+Loading resources from Zeta - Sounds.bsa
+Loading resources from TaleOfTwoWastelands - Main.bsa
+Loading resources from TaleOfTwoWastelands - Textures.bsa
+Loading resources from YUPTTW - Main.bsa
+Loading resources from YUPTTW - Sounds.bsa
+Loading resources from Long15Reloaded - Main.bsa
+Loading resources from Long15Reloaded - Sound.bsa
+Loading resources from MMDD.bsa
+Loading resources from SuspiciousMinds - Meshes.bsa
+Loading resources from SuspiciousMinds - Sounds.bsa
+Loading resources from SuspiciousMinds - Textures.bsa
+Loading resources from FixerUpper.bsa
+Loading resources from RaceToTheBottom - Meshes.bsa
+Loading resources from RaceToTheBottom - Textures.bsa
+Loading resources from NVInteriors_Core - Facegen.bsa
+Loading resources from MojaveArchive.bsa
+Loading resources from Trooper Uncut.bsa
+Loading resources from AnotherInteriorMod - Main.bsa
+Loading FalloutNV.esm (1/82)
+Loading DeadMoney.esm (2/82)
+Loading HonestHearts.esm (3/82)
+Loading OldWorldBlues.esm (4/82)
+Loading LonesomeRoad.esm (5/82)
+Loading GunRunnersArsenal.esm (6/82)
+Loading Fallout3.esm (7/82)
+Loading Anchorage.esm (8/82)
+Loading ThePitt.esm (9/82)
+Loading BrokenSteel.esm (10/82)
+Loading PointLookout.esm (11/82)
+Loading Zeta.esm (12/82)
+Loading TaleOfTwoWastelands.esm (13/82)
+Loading YUPTTW.esm (14/82)
+Loading Long15Reloaded.esm (15/82)
+Loading MMDD.esm (16/82)
+Loading SuspiciousMinds.esm (17/82)
+Loading FixerUpper.esp (18/82)
+Loading RaceToTheBottom.esm (19/82)
+Loading OpenStripMonorailTTW.esm (20/82)
+Loading Mojave Scenery Overhaul.esm (21/82)
+Loading NewHooverDam.esm (22/82)
+Loading Vikki and Vance Improvements.esm (23/82)
+Loading NVInteriors_Core.esm (24/82)
+Loading MojaveArchive.esm (25/82)
+Loading d20Strip.esm (26/82)
+Loading TGDCIO.esm (27/82)
+Loading ZionTrail.esm (28/82)
+Loading ZionTrail-NV.esp (29/82)
+Loading Trooper Uncut.esm (30/82)
+Loading NavmeshOverhaul.esm (31/82)
+Loading MetroCars.esp (32/82)
+Loading Haunted Casino.esm (33/82)
+Loading DCAnniversary.esm (34/82)
+Loading DMsGreatKhansCulture.esm (35/82)
+Loading DryWellsReloaded.esm (36/82)
+Loading AnotherInteriorMod.esm (37/82)
+Loading Lively 188.esm (38/82)
+Loading TGMIO.esm (39/82)
+Loading YUPTTW - Navmesh Overhaul.esp (40/82)
+Loading Trooper's Uncut Merge - Navmesh Overhaul.esp (41/82)
+Loading Mojave Scenery Overhaul - Navmesh Overhaul.esp (42/82)
+Loading Trooper's Uncut Merge - Mojave Scenery Overhaul.esp (43/82)
+Loading TGMIO - Navmesh Overhaul.esp (44/82)
+Loading DC Anniversary Navmesh Fixes.esp (45/82)
+Loading DC Anniversary - TGDCIO.esp (46/82)
+Loading Real Open Strip - Navmesh Overhaul.esp (47/82)
+Loading Open Strip Monorail- Navmesh Overhaul.esp (48/82)
+Loading Open Strip Monorail - TGMIO - Navmesh Overhaul.esp (49/82)
+Loading Lively 188 - Navmesh Overhaul.esp (50/82)
+Loading Lively 188 - Mojave Scenery Overhaul.esp (51/82)
+Loading Lively 188 - Mojave Scenery Overhaul - Navmesh Overhaul.esp (52/82)
+Loading Lively 188 - Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp (53/82)
+Loading NV Interiors Re-Remastered - Navmesh Fixes.esp (54/82)
+Loading NV Interiors Re-Remastered - Navmesh Overhaul.esp (55/82)
+Loading Trooper's Uncut Merge - NV Interiors Re-Remastered.esp (56/82)
+Loading NV Interiors Re-Remastered - Mojave Scenery Overhaul.esp (57/82)
+Loading NV Interiors Re-Remastered - Mojave Scenery Overhaul - Trooper's Uncut Merge.esp (58/82)
+Loading NV Interiors Re-Remastered - Mojave Merchants and Desert Dealers.esp (59/82)
+Loading Another Interior Mod - TTW.esp (60/82)
+Loading Another Interior Mod - DC Anniversary.esp (61/82)
+Loading New Hoover Dam - Navmesh Overhaul.esp (62/82)
+Loading Vikki and Vance Improvements - Navmesh Overhaul.esp (63/82)
+Loading Dry Wells Reloaded Navmesh Fixes.esp (64/82)
+Loading Long 15 Reloaded - Navmesh Overhaul.esp (65/82)
+Loading Zion Trail NV - Mojave Scenery Overhaul.esp (66/82)
+Loading Mojave Archive - Navmesh Overhaul.esp (67/82)
+Loading Mojave Archive - Mojave Scenery Overhaul.esp (68/82)
+Loading DM's Great Khans Culture - Mojave Scenery Overhaul.esp (69/82)
+Loading Mojave Merchants and Desert Dealers - Navmesh Overhaul.esp (70/82)
+Loading Mojave Merchants and Desert Dealers - Trooper's Uncut Merge.esp (71/82)
+Loading Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp (72/82)
+Loading Fixer Upper - Navmesh Overhaul.esp (73/82)
+Loading Fixer Upper - Mojave Scenery Overhaul.esp (74/82)
+Loading Haunted Casino - Navmesh Overhaul.esp (75/82)
+Loading Trooper's Uncut Merge - Haunted Casino.esp (76/82)
+Loading Race to the Bottom - Trooper's Uncut Merge.esp (77/82)
+Loading Race to the Bottom - Mojave Scenery Overhaul.esp (78/82)
+Loading Suspicious Minds - Navmesh Overhaul.esp (79/82)
+Loading Suspicious Minds - Mojave Scenery Overhaul.esp (80/82)
+Loading Suspicious Minds - Mojave Scenery Overhaul - Navmesh Overhaul.esp (81/82)
+Loading Metro Cars - Navmesh Fixes.esp (82/82)
+Done loading files.
+
+Building references...
+============================================================
+Building references for YUPTTW - Navmesh Overhaul.esp
+Building references for Trooper's Uncut Merge - Navmesh Overhaul.esp
+Building references for Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Building references for Trooper's Uncut Merge - Mojave Scenery Overhaul.esp
+Building references for TGMIO - Navmesh Overhaul.esp
+Building references for DC Anniversary Navmesh Fixes.esp
+Building references for DC Anniversary - TGDCIO.esp
+Building references for Real Open Strip - Navmesh Overhaul.esp
+Building references for Open Strip Monorail- Navmesh Overhaul.esp
+Building references for Open Strip Monorail - TGMIO - Navmesh Overhaul.esp
+Building references for Lively 188 - Navmesh Overhaul.esp
+Building references for Lively 188 - Mojave Scenery Overhaul.esp
+Building references for Lively 188 - Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Building references for Lively 188 - Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp
+Building references for NV Interiors Re-Remastered - Navmesh Fixes.esp
+Building references for NV Interiors Re-Remastered - Navmesh Overhaul.esp
+Building references for Trooper's Uncut Merge - NV Interiors Re-Remastered.esp
+Building references for NV Interiors Re-Remastered - Mojave Scenery Overhaul.esp
+Building references for NV Interiors Re-Remastered - Mojave Scenery Overhaul - Trooper's Uncut Merge.esp
+Building references for NV Interiors Re-Remastered - Mojave Merchants and Desert Dealers.esp
+Building references for Another Interior Mod - TTW.esp
+Building references for Another Interior Mod - DC Anniversary.esp
+Building references for New Hoover Dam - Navmesh Overhaul.esp
+Building references for Vikki and Vance Improvements - Navmesh Overhaul.esp
+Building references for Dry Wells Reloaded Navmesh Fixes.esp
+Building references for Long 15 Reloaded - Navmesh Overhaul.esp
+Building references for Zion Trail NV - Mojave Scenery Overhaul.esp
+Building references for Mojave Archive - Navmesh Overhaul.esp
+Building references for Mojave Archive - Mojave Scenery Overhaul.esp
+Building references for DM's Great Khans Culture - Mojave Scenery Overhaul.esp
+Building references for Mojave Merchants and Desert Dealers - Navmesh Overhaul.esp
+Building references for Mojave Merchants and Desert Dealers - Trooper's Uncut Merge.esp
+Building references for Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp
+Building references for Fixer Upper - Navmesh Overhaul.esp
+Building references for Fixer Upper - Mojave Scenery Overhaul.esp
+Building references for Haunted Casino - Navmesh Overhaul.esp
+Building references for Trooper's Uncut Merge - Haunted Casino.esp
+Building references for Race to the Bottom - Trooper's Uncut Merge.esp
+Building references for Race to the Bottom - Mojave Scenery Overhaul.esp
+Building references for Suspicious Minds - Navmesh Overhaul.esp
+Building references for Suspicious Minds - Mojave Scenery Overhaul.esp
+Building references for Suspicious Minds - Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Building references for Metro Cars - Navmesh Fixes.esp
+Done building references
+
+Preparing merge...
+============================================================
+Merging into WAG-Navmesh-2026-12.esp
+Added masters to merged plugin
+
+Getting used FormIDs...
+============================================================
+Getting used FormIDs in YUPTTW - Navmesh Overhaul.esp
+Getting used FormIDs in Trooper's Uncut Merge - Navmesh Overhaul.esp
+Getting used FormIDs in Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Getting used FormIDs in Trooper's Uncut Merge - Mojave Scenery Overhaul.esp
+Getting used FormIDs in TGMIO - Navmesh Overhaul.esp
+Getting used FormIDs in DC Anniversary Navmesh Fixes.esp
+Getting used FormIDs in DC Anniversary - TGDCIO.esp
+Getting used FormIDs in Real Open Strip - Navmesh Overhaul.esp
+Getting used FormIDs in Open Strip Monorail- Navmesh Overhaul.esp
+Getting used FormIDs in Open Strip Monorail - TGMIO - Navmesh Overhaul.esp
+Getting used FormIDs in Lively 188 - Navmesh Overhaul.esp
+Getting used FormIDs in Lively 188 - Mojave Scenery Overhaul.esp
+Getting used FormIDs in Lively 188 - Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Getting used FormIDs in Lively 188 - Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp
+Getting used FormIDs in NV Interiors Re-Remastered - Navmesh Fixes.esp
+Getting used FormIDs in NV Interiors Re-Remastered - Navmesh Overhaul.esp
+Getting used FormIDs in Trooper's Uncut Merge - NV Interiors Re-Remastered.esp
+Getting used FormIDs in NV Interiors Re-Remastered - Mojave Scenery Overhaul.esp
+Getting used FormIDs in NV Interiors Re-Remastered - Mojave Scenery Overhaul - Trooper's Uncut Merge.esp
+Getting used FormIDs in NV Interiors Re-Remastered - Mojave Merchants and Desert Dealers.esp
+Getting used FormIDs in Another Interior Mod - TTW.esp
+Getting used FormIDs in Another Interior Mod - DC Anniversary.esp
+Getting used FormIDs in New Hoover Dam - Navmesh Overhaul.esp
+Getting used FormIDs in Vikki and Vance Improvements - Navmesh Overhaul.esp
+Getting used FormIDs in Dry Wells Reloaded Navmesh Fixes.esp
+Getting used FormIDs in Long 15 Reloaded - Navmesh Overhaul.esp
+Getting used FormIDs in Zion Trail NV - Mojave Scenery Overhaul.esp
+Getting used FormIDs in Mojave Archive - Navmesh Overhaul.esp
+Getting used FormIDs in Mojave Archive - Mojave Scenery Overhaul.esp
+Getting used FormIDs in DM's Great Khans Culture - Mojave Scenery Overhaul.esp
+Getting used FormIDs in Mojave Merchants and Desert Dealers - Navmesh Overhaul.esp
+Getting used FormIDs in Mojave Merchants and Desert Dealers - Trooper's Uncut Merge.esp
+Getting used FormIDs in Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp
+Getting used FormIDs in Fixer Upper - Navmesh Overhaul.esp
+Getting used FormIDs in Fixer Upper - Mojave Scenery Overhaul.esp
+Getting used FormIDs in Haunted Casino - Navmesh Overhaul.esp
+Getting used FormIDs in Trooper's Uncut Merge - Haunted Casino.esp
+Getting used FormIDs in Race to the Bottom - Trooper's Uncut Merge.esp
+Getting used FormIDs in Race to the Bottom - Mojave Scenery Overhaul.esp
+Getting used FormIDs in Suspicious Minds - Navmesh Overhaul.esp
+Getting used FormIDs in Suspicious Minds - Mojave Scenery Overhaul.esp
+Getting used FormIDs in Suspicious Minds - Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Getting used FormIDs in Metro Cars - Navmesh Fixes.esp
+
+Renumbering FormIDs...
+============================================================
+Renumbering FormIDs in YUPTTW - Navmesh Overhaul.esp
+Renumbering FormIDs in Trooper's Uncut Merge - Navmesh Overhaul.esp
+Renumbering FormIDs in Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Renumbering FormIDs in Trooper's Uncut Merge - Mojave Scenery Overhaul.esp
+Renumbering FormIDs in TGMIO - Navmesh Overhaul.esp
+Renumbering FormIDs in DC Anniversary Navmesh Fixes.esp
+Renumbering FormIDs in DC Anniversary - TGDCIO.esp
+Renumbering FormIDs in Real Open Strip - Navmesh Overhaul.esp
+Renumbering FormIDs in Open Strip Monorail- Navmesh Overhaul.esp
+Renumbering FormIDs in Open Strip Monorail - TGMIO - Navmesh Overhaul.esp
+Renumbering FormIDs in Lively 188 - Navmesh Overhaul.esp
+Renumbering FormIDs in Lively 188 - Mojave Scenery Overhaul.esp
+Renumbering FormIDs in Lively 188 - Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Renumbering FormIDs in Lively 188 - Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp
+Renumbering FormIDs in NV Interiors Re-Remastered - Navmesh Fixes.esp
+Renumbering FormIDs in NV Interiors Re-Remastered - Navmesh Overhaul.esp
+Renumbering FormIDs in Trooper's Uncut Merge - NV Interiors Re-Remastered.esp
+Renumbering FormIDs in NV Interiors Re-Remastered - Mojave Scenery Overhaul.esp
+Renumbering FormIDs in NV Interiors Re-Remastered - Mojave Scenery Overhaul - Trooper's Uncut Merge.esp
+Renumbering FormIDs in NV Interiors Re-Remastered - Mojave Merchants and Desert Dealers.esp
+Renumbering FormIDs in Another Interior Mod - TTW.esp
+Renumbering FormIDs in Another Interior Mod - DC Anniversary.esp
+Renumbering FormIDs in New Hoover Dam - Navmesh Overhaul.esp
+Renumbering FormIDs in Vikki and Vance Improvements - Navmesh Overhaul.esp
+Renumbering FormIDs in Dry Wells Reloaded Navmesh Fixes.esp
+Renumbering FormIDs in Long 15 Reloaded - Navmesh Overhaul.esp
+Renumbering FormIDs in Zion Trail NV - Mojave Scenery Overhaul.esp
+Renumbering FormIDs in Mojave Archive - Navmesh Overhaul.esp
+Renumbering FormIDs in Mojave Archive - Mojave Scenery Overhaul.esp
+Renumbering FormIDs in DM's Great Khans Culture - Mojave Scenery Overhaul.esp
+Renumbering FormIDs in Mojave Merchants and Desert Dealers - Navmesh Overhaul.esp
+Renumbering FormIDs in Mojave Merchants and Desert Dealers - Trooper's Uncut Merge.esp
+Renumbering FormIDs in Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp
+Renumbering FormIDs in Fixer Upper - Navmesh Overhaul.esp
+Renumbering FormIDs in Fixer Upper - Mojave Scenery Overhaul.esp
+Renumbering FormIDs in Haunted Casino - Navmesh Overhaul.esp
+Renumbering FormIDs in Trooper's Uncut Merge - Haunted Casino.esp
+Renumbering FormIDs in Race to the Bottom - Trooper's Uncut Merge.esp
+Renumbering FormIDs in Race to the Bottom - Mojave Scenery Overhaul.esp
+Renumbering FormIDs in Suspicious Minds - Navmesh Overhaul.esp
+Renumbering FormIDs in Suspicious Minds - Mojave Scenery Overhaul.esp
+Renumbering FormIDs in Suspicious Minds - Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Renumbering FormIDs in Metro Cars - Navmesh Fixes.esp
+
+Copying records...
+============================================================
+Copying records from Metro Cars - Navmesh Fixes.esp
+Copying [NAVI:00014B92]
+Copying AAMuseumCarRaider12 "Metro Carriage" [CELL:1F006183]
+Copying [REFR:1F0068B3] (places AATrainDoor "Door" [DOOR:1F00158C] in GRUP Cell Persistent Children of AAMuseumCarRaider12 "Metro Carriage" [CELL:1F006183])
+Copying records from Suspicious Minds - Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Copying WastelandNV "Mojave Wasteland" [WRLD:000DA726]
+Copying GSCemetery [CELL:000DADAF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,3)
+Copying [CELL:000DADB6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -15,2)
+Copying [CELL:000DADB7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,2)
+Copying [CELL:000DADC6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,1)
+Copying [CELL:000DAEA8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -17,3)
+Copying [CELL:000DAEB0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -17,2)
+Copying [CELL:000DAEB1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -18,2)
+Copying [CELL:000DAEB8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -17,1)
+Copying [CELL:000DAEB9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -17,0)
+Copying [CELL:000DAEBA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -18,1)
+Copying [NAVM:0016B043] (for [CELL:000DADB7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,2))
+Copying [NAVM:00177F71] (for [CELL:000DAEB9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -17,0))
+Copying [NAVM:00177F72] (for [CELL:000DAEBA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -18,1))
+Copying [NAVM:00177F77] (for [CELL:000DAEB1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -18,2))
+Copying [NAVM:001789A9] (for [CELL:000DADB6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -15,2))
+Copying [NAVM:001789AA] (for [CELL:000DADB6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -15,2))
+Copying [NAVM:00179B20] (for [CELL:000DAEA8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -17,3))
+Copying [NAVM:00179B22] (for GSCemetery [CELL:000DADAF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,3))
+Copying [NAVM:00179B23] (for [CELL:000DAEB0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -17,2))
+Copying [NAVM:00179B24] (for [CELL:000DAEB8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -17,1))
+Copying [NAVM:00179B25] (for [CELL:000DAEB8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -17,1))
+Copying [NAVM:00179EA7] (for [CELL:000DADC6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,1))
+Copying [NAVM:00179EA8] (for [CELL:000DADC6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,1))
+Copying [NAVM:14002437] (for [CELL:000DADB6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -15,2))
+Copying [NAVM:14002438] (for GSCemetery [CELL:000DADAF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,3))
+Copying records from Suspicious Minds - Mojave Scenery Overhaul.esp
+Copying records from Suspicious Minds - Navmesh Overhaul.esp
+Copying records from Race to the Bottom - Mojave Scenery Overhaul.esp
+Copying [CELL:000DAC5F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,13)
+Copying RockCrushingPlant [CELL:000DAC67] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,12)
+Copying [CELL:000DAD50] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,14)
+Copying [CELL:000DAD58] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,13)
+Copying [CELL:000DAD59] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,13)
+Copying [CELL:000DAD60] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,12)
+Copying [CELL:000DAD61] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,12)
+Copying [CELL:000DAD68] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,11)
+Copying [NAVM:00161414] (for [CELL:000DAD50] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,14))
+Copying [NAVM:00161417] (for [CELL:000DAD58] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,13))
+Copying [NAVM:00161419] (for [CELL:000DAD59] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,13))
+Copying [NAVM:0016141C] (for [CELL:000DAD60] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,12))
+Copying [NAVM:0016141D] (for [CELL:000DAD68] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,11))
+Copying [NAVM:00161421] (for [CELL:000DAC5F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,13))
+Copying [NAVM:00161425] (for RockCrushingPlant [CELL:000DAC67] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,12))
+Copying [NAVM:0016AFFB] (for [CELL:000DAD61] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,12))
+Copying [NAVM:14000BE0] (for [CELL:000DAD60] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,12))
+Copying records from Race to the Bottom - Trooper's Uncut Merge.esp
+Copying [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726])
+Copying CampMcCarranGate [CELL:000DAC34] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -5,18)
+Copying [REFR:001287F5] (places NVMcCarranSignGate "Door" [DOOR:0015D0D2] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at -5,18)
+Copying [NAVM:0015F905] (for CampMcCarranGate [CELL:000DAC34] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -5,18))
+Copying records from Trooper's Uncut Merge - Haunted Casino.esp
+Copying [CELL:000DAC2D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -6,19)
+Copying ElReyMotel [CELL:000DAC35] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -6,18)
+Copying [NAVM:0015F901] (for [CELL:000DAC2D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -6,19))
+Copying [NAVM:0015F906] (for ElReyMotel [CELL:000DAC35] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -6,18))
+Copying records from Haunted Casino - Navmesh Overhaul.esp
+Copying [CELL:000DAC2E] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -7,19)
+Copying [NAVM:0015F902] (for [CELL:000DAC2E] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -7,19))
+Copying records from Fixer Upper - Mojave Scenery Overhaul.esp
+Copying [CELL:000E19F4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -15,-10)
+Copying [NAVM:000EC34E] (for [CELL:000E19F4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -15,-10))
+Copying CrashedVertibirdMapMakerREF [REFR:0015461A] (places MapMarker [STAT:00000010] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 1,-30)
+Copying records from Fixer Upper - Navmesh Overhaul.esp
+Copying SLLoneWolfRadio [CELL:000E19F5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,-10)
+Copying [NAVM:000EC34D] (for SLLoneWolfRadio [CELL:000E19F5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,-10))
+Copying records from Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp
+Copying [CELL:000DAD62] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,12)
+Copying [CELL:000DAD69] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,11)
+Copying [CELL:000DAD6A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,11)
+Copying [CELL:000DAD6B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -12,11)
+Copying [CELL:000DAD72] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,10)
+Copying [CELL:000DAD73] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -12,10)
+Copying [CELL:000DDDD8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 11,16)
+Copying SLFishermansShack [CELL:000DDDDF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 12,15)
+Copying [CELL:000DDDE0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 11,15)
+Copying [CELL:000DDDE1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,15)
+Copying [CELL:000DDDE8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 11,14)
+Copying [CELL:000DDE23] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,7)
+Copying [CELL:000DDE2A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,6)
+Copying [CELL:000DDE2B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,6)
+Copying [CELL:000DDE32] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,5)
+Copying [CELL:000DDE33] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,5)
+Copying [CELL:000DDE3B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,4)
+Copying [CELL:000DDF24] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,6)
+Copying [CELL:000DDF2C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,5)
+Copying [NAVM:000EB904] (for [CELL:000DDE33] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,5))
+Copying [NAVM:000EB905] (for [CELL:000DDE32] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,5))
+Copying [NAVM:000EB92F] (for [CELL:000DDF2C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,5))
+Copying [NAVM:000ED4F7] (for [CELL:000DDF24] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,6))
+Copying [NAVM:001330C9] (for [CELL:000DDE23] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,7))
+Copying [NAVM:001330CD] (for [CELL:000DDE2A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,6))
+Copying [NAVM:001330CE] (for [CELL:000DDE2B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,6))
+Copying [NAVM:001652BB] (for SLFishermansShack [CELL:000DDDDF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 12,15))
+Copying [NAVM:001652BC] (for [CELL:000DDDE0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 11,15))
+Copying [NAVM:001652BD] (for [CELL:000DDDE1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,15))
+Copying [NAVM:001652C2] (for [CELL:000DDDE8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 11,14))
+Copying [NAVM:00165892] (for [CELL:000DDDD8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 11,16))
+Copying [NAVM:0016ADA9] (for [CELL:000DAD6B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -12,11))
+Copying [NAVM:0016ADAC] (for [CELL:000DAD72] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,10))
+Copying [NAVM:0016ADAD] (for [CELL:000DAD73] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -12,10))
+Copying [NAVM:0016AFFC] (for [CELL:000DAD62] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,12))
+Copying [NAVM:0016AFFD] (for [CELL:000DAD69] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,11))
+Copying [NAVM:0016AFFE] (for [CELL:000DAD6A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,11))
+Copying [NAVM:0016AFFF] (for [CELL:000DAD6A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,11))
+Copying [NAVM:0016B33F] (for [CELL:000DDE3B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,4))
+Copying [NAVM:14001DB8] (for [CELL:000DDE33] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,5))
+Copying [NAVM:14002827] (for [CELL:000DAD6B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -12,11))
+Copying records from Mojave Merchants and Desert Dealers - Trooper's Uncut Merge.esp
+Copying [CELL:00084328] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-10)
+Copying [CELL:000DAC3D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -6,17)
+Copying [NAVM:0014F12C] (for [CELL:00084328] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-10))
+Copying [NAVM:0015F90C] (for [CELL:000DAC3D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -6,17))
+Copying records from Mojave Merchants and Desert Dealers - Navmesh Overhaul.esp
+Copying [CELL:00084326] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-11)
+Copying [CELL:00084327] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-10)
+Copying SLToxicWasteSite [CELL:0008432D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-9)
+Copying [CELL:00084331] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-8)
+Copying [CELL:00084332] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-9)
+Copying [CELL:00084347] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-8)
+Copying [CELL:0008434A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-9)
+Copying Novac [CELL:0008434B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,-9)
+Copying [CELL:0008434E] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-10)
+Copying [CELL:0008434F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,-10)
+Copying [CELL:00084353] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-11)
+Copying [CELL:000DABE5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -6,28)
+Copying [CELL:000DDDD9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,16)
+Copying [CELL:000DDDE2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,15)
+Copying [CELL:000DDDE9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,14)
+Copying [NAVM:000EAC09] (for [CELL:00084326] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-11))
+Copying [NAVM:000EAC0A] (for [CELL:00084353] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-11))
+Copying [NAVM:000EAC28] (for [CELL:00084327] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-10))
+Copying [NAVM:000EAC29] (for SLToxicWasteSite [CELL:0008432D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-9))
+Copying [NAVM:0014E295] (for [CELL:00084331] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-8))
+Copying [NAVM:0014F12D] (for [CELL:00084332] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-9))
+Copying [NAVM:0014F12E] (for [CELL:0008434A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-9))
+Copying [NAVM:0014F12F] (for [CELL:0008434A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-9))
+Copying [NAVM:0014F131] (for [CELL:0008434E] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-10))
+Copying [NAVM:0014F134] (for [CELL:0008434F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,-10))
+Copying [NAVM:00152D7C] (for [CELL:0008434A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-9))
+Copying [NAVM:00155523] (for [CELL:00084347] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-8))
+Copying [NAVM:001652C3] (for [CELL:000DDDE9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,14))
+Copying [NAVM:00165841] (for [CELL:000DDDE2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,15))
+Copying [NAVM:00165894] (for [CELL:000DDDD9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,16))
+Copying [NAVM:00175F8B] (for [CELL:000DABE5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -6,28))
+Copying [NAVM:00177688] (for Novac [CELL:0008434B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,-9))
+Copying [REFR:0F002116] (places OffDoorWoodFrameStatic "Door" [DOOR:001227B8] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 7,-9)
+Copying records from DM's Great Khans Culture - Mojave Scenery Overhaul.esp
+Copying [CELL:000DAE4C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -21,15)
+Copying [NAVM:0016AFEA] (for [CELL:000DAE4C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -21,15))
+Copying records from Mojave Archive - Mojave Scenery Overhaul.esp
+Copying [CELL:000DDEA2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,23)
+Copying [CELL:000DDEA9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,22)
+Copying [CELL:000DDEAA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,22)
+Copying [CELL:000DDEAB] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,22)
+Copying [CELL:000DDEB1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,21)
+Copying PumpStationEast [CELL:000DDEB2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,21)
+Copying [CELL:000DDEB3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,21)
+Copying [CELL:000DDEBA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,20)
+Copying [NAVM:0015EA8A] (for [CELL:000DDEB1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,21))
+Copying [NAVM:0015EA8B] (for [CELL:000DDEB1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,21))
+Copying [NAVM:0015EA8C] (for [CELL:000DDEB1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,21))
+Copying [NAVM:00177B94] (for PumpStationEast [CELL:000DDEB2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,21))
+Copying [NAVM:00177B95] (for PumpStationEast [CELL:000DDEB2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,21))
+Copying [NAVM:00177B96] (for [CELL:000DDEB3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,21))
+Copying [NAVM:00177B9A] (for [CELL:000DDEA2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,23))
+Copying [NAVM:00177BBC] (for [CELL:000DDEBA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,20))
+Copying [NAVM:00177BBF] (for [CELL:000DDEBA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,20))
+Copying [NAVM:00177BC2] (for [CELL:000DDEA9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,22))
+Copying [NAVM:00177BC3] (for [CELL:000DDEAA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,22))
+Copying [NAVM:00177BC7] (for [CELL:000DDEAB] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,22))
+Copying [NAVM:180021DE] (for [CELL:000DDEB3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,21))
+Copying records from Mojave Archive - Navmesh Overhaul.esp
+Copying [CELL:000DAC10] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,22)
+Copying [CELL:000DAC18] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,21)
+Copying [CELL:000DDEA3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,23)
+Copying [CELL:000DDEB0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 3,21)
+Copying [CELL:000DDEB9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,20)
+Copying [CELL:000DDEBB] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,20)
+Copying [CELL:000DDEC2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,19)
+Copying OVESewageDitchToSewerCE02 [REFR:00130000] (places SewerLidExit01 "Manhole" [DOOR:00060732] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 2,21)
+Copying [NAVM:0015EA88] (for [CELL:000DDEB0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 3,21))
+Copying [NAVM:0015F8A0] (for [CELL:000DDEB9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,20))
+Copying [NAVM:0015F8A1] (for [CELL:000DDEB9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,20))
+Copying [NAVM:0015F8A2] (for [CELL:000DDEB9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,20))
+Copying [NAVM:0017773D] (for [CELL:000DDEC2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,19))
+Copying [NAVM:00177B9B] (for [CELL:000DAC18] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,21))
+Copying [NAVM:00177B9D] (for [CELL:000DAC10] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,22))
+Copying [NAVM:00177BBD] (for [CELL:000DDEBB] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,20))
+Copying [NAVM:00177BC5] (for [CELL:000DDEA3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,23))
+Copying records from Zion Trail NV - Mojave Scenery Overhaul.esp
+Copying [CELL:000DAAB8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -17,33)
+Copying [NAVM:0016769B] (for [CELL:000DAAB8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -17,33))
+Copying records from Long 15 Reloaded - Navmesh Overhaul.esp
+Copying [CELL:000E1B73] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -22,-26)
+Copying [NAVM:0015E0EA] (for [CELL:000E1B73] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -22,-26))
+Copying NVDLC04NukedNCRGateREF [REFR:0400C472] (places NVDLC04NukedNCRGate "Gate" [DOOR:0400C471] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at -22,-26)
+Copying [REFR:0E0029D0] (places ALLong15EntranceDoor "Gate" [DOOR:0E0025C3] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at -22,-26)
+Copying records from Dry Wells Reloaded Navmesh Fixes.esp
+Copying adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0]
+Copying [CELL:230013FB] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at -1,1)
+Copying [CELL:230013FD] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at -1,2)
+Copying [CELL:23001403] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at 0,1)
+Copying [CELL:23001405] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at 0,2)
+Copying [CELL:2300140F] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at 1,2)
+Copying [CELL:23001463] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0])
+Copying [CELL:23001C11] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at -1,3)
+Copying [CELL:23001C13] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at 0,3)
+Copying [NAVM:23005E94] (for [CELL:23001405] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at 0,2))
+Copying [NAVM:23005E97] (for [CELL:230013FD] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at -1,2))
+Copying adwsewervillaref [REFR:23012CDE] (places MegatonSewerExit01 "Drainage Grate" [DOOR:0001F41E] in GRUP Cell Persistent Children of [CELL:23001463] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0]) at -1,2)
+Copying [REFR:23018372] (places NVDLC01TSKitDoor03 "Door" [DOOR:010121E5] in GRUP Cell Persistent Children of [CELL:23001463] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0]) at -1,2)
+Copying [REFR:2301860F] (places NVDLC02InvisibleCaveDoorEnter "Entrance" [DOOR:02008897] in GRUP Cell Persistent Children of [CELL:23001463] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0]) at -1,2)
+Copying [NAVM:2301D644] (for [CELL:23001403] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at 0,1))
+Copying [NAVM:2301D659] (for [CELL:230013FD] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at -1,2))
+Copying [NAVM:2301D65A] (for [CELL:230013FB] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at -1,1))
+Copying [NAVM:2301D6B6] (for [CELL:230013FD] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at -1,2))
+Copying [NAVM:2301D6BC] (for [CELL:23001C11] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at -1,3))
+Copying [NAVM:2301D6BF] (for [CELL:23001C13] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at 0,3))
+Copying [NAVM:2301D6C9] (for [CELL:2300140F] (in adwDryWellsReloaded "Dry Wells" [WRLD:23000FF0] at 1,2))
+Copying records from Vikki and Vance Improvements - Navmesh Overhaul.esp
+Copying VikkiAndVance "The Vikki and Vance Casino" [CELL:000D7845]
+Copying [NAVM:00164E1F] (for VikkiAndVance "The Vikki and Vance Casino" [CELL:000D7845])
+Copying records from New Hoover Dam - Navmesh Overhaul.esp
+Copying HooverDamIntPowerPlant01 "Hoover Dam Power Plant 01" [CELL:001206D8]
+Copying VHDPowerPlantElev01REF [REFR:00130DE1] (places CleanUtldoorbg01Blue "Door" [DOOR:150017F5] in GRUP Cell Persistent Children of HooverDamIntPowerPlant01 "Hoover Dam Power Plant 01" [CELL:001206D8])
+Copying VHDPPToLLDoor01REF [REFR:00135548] (places VHDPowerPlantToLowerLevelDoor "Door" [DOOR:0014AED1] in GRUP Cell Persistent Children of HooverDamIntPowerPlant01 "Hoover Dam Power Plant 01" [CELL:001206D8])
+Copying HooverDamIntPowerPlant02 "Hoover Dam Power Plant 02" [CELL:00144126]
+Copying VHDPPToLLDoor02aREF [REFR:001441AA] (places VHDPowerPlantToLowerLevelDoor "Door" [DOOR:0014AED1] in GRUP Cell Persistent Children of HooverDamIntPowerPlant02 "Hoover Dam Power Plant 02" [CELL:00144126])
+Copying [NAVM:001442F8] (for HooverDamIntPowerPlant02 "Hoover Dam Power Plant 02" [CELL:00144126])
+Copying HooverDamIntPowerPlant01b "Hoover Dam Offices" [CELL:00175D68]
+Copying vHDPowerPlant01toOffices02 [REFR:00175D6A] (places CleanUtldoor01Red "Door" [DOOR:150017FB] in GRUP Cell Persistent Children of HooverDamIntPowerPlant01 "Hoover Dam Power Plant 01" [CELL:001206D8])
+Copying [NAVM:00175F7E] (for HooverDamIntPowerPlant01 "Hoover Dam Power Plant 01" [CELL:001206D8])
+Copying [NAVM:00176174] (for HooverDamIntPowerPlant01b "Hoover Dam Offices" [CELL:00175D68])
+Copying records from Another Interior Mod - DC Anniversary.esp
+Copying [CELL:06000C46] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 7,-5)
+Copying [CELL:06000C64] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 8,-6)
+Copying [CELL:06000C65] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 7,-6)
+Copying HubrisComicsExterior [CELL:06000C66] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 6,-6)
+Copying PotomacMirelurkNest01 [CELL:06000C84] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 7,-7)
+Copying [CELL:06000D8F] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 19,-16)
+Copying AnacostiaCrossingExterior [CELL:06000D90] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 18,-16)
+Copying RivetCityExterior08 [CELL:06000DAF] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 18,-17)
+Copying [CELL:06002DB4] (in Wasteland "Wasteland" [WRLD:0607EA1F])
+Copying [REFR:0601707F] (places MetroGateLoad "Metal Gate" [DOOR:0601F920] in GRUP Cell Persistent Children of [CELL:06002DB4] (in Wasteland "Wasteland" [WRLD:0607EA1F]) at 18,-16)
+Copying MetroCenter08 "Anacostia Crossing Station" [CELL:0601A283]
+Copying [REFR:0601BD41] (places SewerEntranceDoor01 "Sewer Grate" [DOOR:000444B1] in GRUP Cell Persistent Children of [CELL:06002DB4] (in Wasteland "Wasteland" [WRLD:0607EA1F]) at 7,-6)
+Copying [NAVM:06044DE6] (for HubrisComicsExterior [CELL:06000C66] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 6,-6))
+Copying [NAVM:0605422F] (for MetroCenter08 "Anacostia Crossing Station" [CELL:0601A283])
+Copying [NAVM:06054D98] (for PotomacMirelurkNest01 [CELL:06000C84] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 7,-7))
+Copying [NAVM:06054D9B] (for [CELL:06000C65] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 7,-6))
+Copying [NAVM:06054D9E] (for PotomacMirelurkNest01 [CELL:06000C84] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 7,-7))
+Copying [NAVM:06054D9F] (for [CELL:06000C65] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 7,-6))
+Copying [NAVM:060569F1] (for RivetCityExterior08 [CELL:06000DAF] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 18,-17))
+Copying [NAVM:060569F4] (for RivetCityExterior08 [CELL:06000DAF] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 18,-17))
+Copying [NAVM:06071F93] (for [CELL:06000C64] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 8,-6))
+Copying [NAVM:06071F95] (for [CELL:06000C64] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 8,-6))
+Copying [NAVM:0607295C] (for [CELL:06000D8F] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 19,-16))
+Copying [NAVM:060761EA] (for PotomacMirelurkNest01 [CELL:06000C84] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 7,-7))
+Copying Wasteland "Wasteland" [WRLD:0607EA1F]
+Copying [NAVM:06099BEC] (for AnacostiaCrossingExterior [CELL:06000D90] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 18,-16))
+Copying [NAVM:060BEA46] (for [CELL:06000C46] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 7,-5))
+Copying [NAVM:060BEA56] (for [CELL:06000C46] (in Wasteland "Wasteland" [WRLD:0607EA1F] at 7,-5))
+Copying AlexandriaCityHall02 "Alexandria Courthouse" [CELL:2100A4D0]
+Copying [REFR:21012054] (places MetLadderLoad01 "Ladder" [DOOR:00020791] in GRUP Cell Persistent Children of MetroCenter08 "Anacostia Crossing Station" [CELL:0601A283])
+Copying [REFR:21012976] (places BLD12Door01DC "Door" [DOOR:0602E2B5] in GRUP Cell Persistent Children of AlexandriaCityHall02 "Alexandria Courthouse" [CELL:2100A4D0])
+Copying records from Another Interior Mod - TTW.esp
+Copying records from NV Interiors Re-Remastered - Mojave Merchants and Desert Dealers.esp
+Copying [CELL:000DABED] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -6,27)
+Copying [CELL:000DAC36] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -7,18)
+Copying [CELL:000DDE38] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 11,4)
+Copying CottonwoodCove [CELL:000DEAE0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-23)
+Copying [CELL:000DEAF1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,-25)
+Copying [NAVM:00137AC2] (for CottonwoodCove [CELL:000DEAE0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-23))
+Copying [NAVM:0013A4BC] (for [CELL:000DEAF1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,-25))
+Copying [NAVM:0015F907] (for [CELL:000DAC36] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -7,18))
+Copying [NAVM:0016C3BB] (for [CELL:000DDE38] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 11,4))
+Copying [NAVM:00175D65] (for [CELL:000DABED] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -6,27))
+Copying FNVIntSLBarracks01 "NCR Men's Barracks" [CELL:170B475C]
+Copying [REFR:170B478D] (places BarracksDoor "Door" [DOOR:0010954F] in GRUP Cell Persistent Children of FNVIntSLBarracks01 "NCR Men's Barracks" [CELL:170B475C])
+Copying [REFR:170B47BD] (places BarracksDoor "Door" [DOOR:0010954F] in GRUP Cell Persistent Children of FNVIntSLBarracks01 "NCR Men's Barracks" [CELL:170B475C])
+Copying records from NV Interiors Re-Remastered - Mojave Scenery Overhaul - Trooper's Uncut Merge.esp
+Copying [CELL:000DABCE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -7,31)
+Copying [CELL:000DABD5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -6,30)
+Copying [CELL:000DABD6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -7,30)
+Copying [CELL:000DACCC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,31)
+Copying [CELL:000DADB9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,0)
+Copying [CELL:000DDA50] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 11,33)
+Copying [CELL:000DDA51] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,33)
+Copying [CELL:000DDA59] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,32)
+Copying [CELL:000DDDB9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,20)
+Copying [CELL:000DDDC1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,19)
+Copying [CELL:000DDDCD] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,17)
+Copying [CELL:000DDDD4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,16)
+Copying [CELL:000DDDD5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,16)
+Copying [CELL:000DDDD6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,16)
+Copying [CELL:000DDDDD] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,15)
+Copying [CELL:000DEA06] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,-27)
+Copying CottonwoodCoveCamp [CELL:000DEAD8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-22)
+Copying [CELL:000DEAD9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,-22)
+Copying [CELL:000DEADF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-22)
+Copying [CELL:000DEAF0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-25)
+Copying [CELL:000DEBD8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-22)
+Copying [CELL:000DEBD9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-22)
+Copying [CELL:000DEBE0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-23)
+Copying [CELL:000E18AD] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,-1)
+Copying [CELL:000E19A6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,-1)
+Copying [CELL:000E19A7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,-1)
+Copying [CELL:000E19AE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,-2)
+Copying [NAVM:000ED4C4] (for [CELL:000E19AE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,-2))
+Copying [NAVM:000F0564] (for [CELL:000E19A6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,-1))
+Copying [NAVM:000F0565] (for [CELL:000E19A6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,-1))
+Copying [NAVM:000F056C] (for [CELL:000DADB9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,0))
+Copying [NAVM:000F0640] (for [CELL:000E19A7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,-1))
+Copying [NAVM:001087CC] (for [CELL:000DDA50] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 11,33))
+Copying [NAVM:001087D4] (for [CELL:000DDA59] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,32))
+Copying [NAVM:00109579] (for [CELL:000DDA51] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,33))
+Copying [REFR:00133E41] (places OffDoorMetalFrameStatic "Door" [DOOR:001227B5] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 15,-22)
+Copying [NAVM:0013449A] (for CottonwoodCoveCamp [CELL:000DEAD8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-22))
+Copying [NAVM:001350CC] (for [CELL:000DDDD4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,16))
+Copying [NAVM:001350CD] (for [CELL:000DDDD4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,16))
+Copying [NAVM:001383F0] (for CottonwoodCove [CELL:000DEAE0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-23))
+Copying [NAVM:001383F2] (for [CELL:000DEAD9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,-22))
+Copying [NAVM:001383F3] (for [CELL:000DEAD9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,-22))
+Copying [NAVM:0013A849] (for [CELL:000DEBD8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-22))
+Copying [NAVM:0015EA21] (for [CELL:000DACCC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,31))
+Copying [NAVM:0015EA35] (for [CELL:000DABCE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -7,31))
+Copying [NAVM:00164C20] (for [CELL:000DEA06] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,-27))
+Copying [NAVM:001652B9] (for [CELL:000DDDDD] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,15))
+Copying [NAVM:001652D1] (for [CELL:000DDDB9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,20))
+Copying [NAVM:001652D6] (for [CELL:000DDDC1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,19))
+Copying [NAVM:00165352] (for [CELL:000DEAF0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-25))
+Copying [NAVM:0016588A] (for [CELL:000DDDCD] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,17))
+Copying [NAVM:00165890] (for [CELL:000DDDD6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,16))
+Copying [NAVM:0016B06F] (for [CELL:000E18AD] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,-1))
+Copying [NAVM:0016B5F7] (for [CELL:000DDDD5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,16))
+Copying [NAVM:00170FC9] (for [CELL:000DEBE0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-23))
+Copying [NAVM:00170FCA] (for [CELL:000DEBD9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-22))
+Copying [NAVM:00170FCB] (for [CELL:000DEADF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-22))
+Copying [NAVM:00175B41] (for [CELL:000E18AD] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,-1))
+Copying [NAVM:00175D5A] (for [CELL:000DABD5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -6,30))
+Copying [NAVM:00175D5B] (for [CELL:000DABD6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -7,30))
+Copying [REFR:1D000883] (places BarracksDoor "Door" [DOOR:0010954F] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 14,-22)
+Copying [REFR:1702FBB5] (places dlc04shackdoorB "Door" [DOOR:00168973] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 15,-22)
+Copying [REFR:17054BD7] (places NVInvisibleDoor "Door" [DOOR:00173889] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 10,20)
+Copying [REFR:1705C1AC] (places NVInvisibleDoor "Door" [DOOR:00173889] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 10,20)
+Copying [REFR:1705C1AD] (places NVInvisibleDoor "Door" [DOOR:00173889] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 10,20)
+Copying [REFR:1705ECD2] (places NVInvisibleDoor "Door" [DOOR:00173889] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 10,20)
+Copying [REFR:1705ECD3] (places NVInvisibleDoor "Door" [DOOR:00173889] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 10,20)
+Copying records from NV Interiors Re-Remastered - Mojave Scenery Overhaul.esp
+Copying [CELL:000DABD7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,30)
+Copying [CELL:000DABDE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -7,29)
+Copying [CELL:000DACC7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,0)
+Copying [CELL:000E18AC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -7,-1)
+Copying [CELL:000E18B5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,-2)
+Copying [NAVM:000ED284] (for [CELL:000E18AC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -7,-1))
+Copying [NAVM:000ED4C6] (for [CELL:000E18B5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,-2))
+Copying [NAVM:000F0566] (for [CELL:000DACC7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,0))
+Copying [NAVM:0015EA47] (for [CELL:000DABDE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -7,29))
+Copying [NAVM:00175D5C] (for [CELL:000DABD7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,30))
+Copying [REFR:170049AD] (places NVRanchHouseExtDoor "Door" [DOOR:0013005D] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at -7,30)
+Copying records from Trooper's Uncut Merge - NV Interiors Re-Remastered.esp
+Copying records from NV Interiors Re-Remastered - Navmesh Overhaul.esp
+Copying [CELL:000DABCF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,31)
+Copying NewVegasSteel [CELL:000DAC47] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,16)
+Copying [CELL:000DAC4F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,15)
+Copying [CELL:000DDB3C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,35)
+Copying [CELL:000DDB3D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,35)
+Copying [CELL:000DDE72] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,29)
+Copying [CELL:000DDEF9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,12)
+Copying [CELL:000DEAF7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-25)
+Copying [CELL:000DEAFE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,-26)
+Copying [CELL:000DEAFF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-26)
+Copying [CELL:000DEBD1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-21)
+Copying [CELL:000DEBF8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-26)
+Copying [CELL:000DEC00] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-27)
+Copying [CELL:000DEC01] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-27)
+Copying [CELL:000DEC02] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,-27)
+Copying [CELL:000DEC09] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-28)
+Copying [NAVM:000FB770] (for [CELL:000DAC4F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,15))
+Copying [REFR:00104E2E] (places LamplightSouvDoor "Door" [DOOR:0002D96A] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 6,35)
+Copying [REFR:00104E2F] (places LamplightSouvDoor "Door" [DOOR:0002D96A] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 6,35)
+Copying [REFR:00104E30] (places LamplightSouvDoor "Door" [DOOR:0002D96A] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 6,35)
+Copying [NAVM:001050B6] (for [CELL:000DEBD1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-21))
+Copying [NAVM:00108798] (for [CELL:000DDB3C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,35))
+Copying [NAVM:00108799] (for [CELL:000DDB3D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,35))
+Copying Hangar1bDoor2 [REFR:001093DC] (places RCSmDoorLoadL "Door" [DOOR:060A9CD3] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 7,35)
+Copying [REFR:00127DDC] (places VMS18CarlyleDoorInt "Door" [DOOR:00127DCA] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at -1,30)
+Copying [NAVM:0013A829] (for [CELL:000DDEF9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,12))
+Copying BoulderCityWorld "Boulder City Ruins" [WRLD:0014C723]
+Copying [CELL:0014C74C] (in BoulderCityWorld "Boulder City Ruins" [WRLD:0014C723] at 0,1)
+Copying [CELL:0014C74D] (in BoulderCityWorld "Boulder City Ruins" [WRLD:0014C723])
+Copying [NAVM:0014DE73] (for [CELL:000DEBF8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-26))
+Copying [NAVM:0014DE75] (for [CELL:000DEC00] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-27))
+Copying [NAVM:0014DE79] (for [CELL:000DEC01] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-27))
+Copying [REFR:0014E277] (places JunkWallDoor "Junk Door" [DOOR:00157F12] in GRUP Cell Persistent Children of [CELL:0014C74D] (in BoulderCityWorld "Boulder City Ruins" [WRLD:0014C723]) at 0,1)
+Copying [REFR:0014E92E] (places OffDoorWoodFrameStatic "Door" [DOOR:001227B8] in GRUP Cell Persistent Children of [CELL:0014C74D] (in BoulderCityWorld "Boulder City Ruins" [WRLD:0014C723]) at 0,1)
+Copying [NAVM:00151506] (for [CELL:0014C74C] (in BoulderCityWorld "Boulder City Ruins" [WRLD:0014C723] at 0,1))
+Copying [REFR:001558AC] (places CaveDoor01 "Door" [DOOR:00015A1B] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 9,-25)
+Copying [NAVM:0015E9FE] (for [CELL:000DDE72] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,29))
+Copying [NAVM:0015EA36] (for [CELL:000DABCF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,31))
+Copying [NAVM:0016012F] (for NewVegasSteel [CELL:000DAC47] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,16))
+Copying [NAVM:00165305] (for [CELL:000DEC02] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,-27))
+Copying [NAVM:00165318] (for [CELL:000DEC09] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-28))
+Copying [NAVM:0016535D] (for [CELL:000DEAF7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-25))
+Copying [NAVM:00165361] (for [CELL:000DEAFF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-26))
+Copying [NAVM:00170FD6] (for [CELL:000DEAFE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,-26))
+Copying [REFR:1704D147] (places NVInvisibleDoor "Door" [DOOR:00173889] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at -8,16)
+Copying records from NV Interiors Re-Remastered - Navmesh Fixes.esp
+Copying records from Lively 188 - Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp
+Copying records from Lively 188 - Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Copying [CELL:000DDE13] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,9)
+Copying [CELL:000DDE1B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,8)
+Copying [CELL:000DDF0C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,9)
+Copying [CELL:000DDF14] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,8)
+Copying [CELL:000DDF15] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,8)
+Copying 188TradingPost [CELL:000DDF1C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,7)
+Copying [CELL:000DDF1D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,7)
+Copying [CELL:000DDF1E] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,7)
+Copying SLWastelanderShack02 [CELL:000DDF25] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,6)
+Copying [NAVM:000ED4FA] (for [CELL:000DDF1E] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,7))
+Copying [NAVM:001330BD] (for 188TradingPost [CELL:000DDF1C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,7))
+Copying [NAVM:001330C2] (for SLWastelanderShack02 [CELL:000DDF25] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,6))
+Copying [NAVM:001330C3] (for [CELL:000DDF0C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,9))
+Copying [NAVM:001330C4] (for [CELL:000DDF14] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,8))
+Copying [NAVM:001330D2] (for [CELL:000DDE13] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,9))
+Copying [NAVM:001330D4] (for [CELL:000DDE1B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,8))
+Copying [NAVM:00172FFD] (for [CELL:000DDF1D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,7))
+Copying [NAVM:00173FC4] (for SLWastelanderShack02 [CELL:000DDF25] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,6))
+Copying [NAVM:00173FC5] (for SLWastelanderShack02 [CELL:000DDF25] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,6))
+Copying [NAVM:00173FC6] (for SLWastelanderShack02 [CELL:000DDF25] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,6))
+Copying [NAVM:00174820] (for SLWastelanderShack02 [CELL:000DDF25] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,6))
+Copying [NAVM:00174C08] (for 188TradingPost [CELL:000DDF1C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,7))
+Copying [NAVM:00174C09] (for 188TradingPost [CELL:000DDF1C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,7))
+Copying [NAVM:00179741] (for [CELL:000DDF15] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,8))
+Copying [NAVM:2500DD2F] (for [CELL:000DDF14] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,8))
+Copying records from Lively 188 - Mojave Scenery Overhaul.esp
+Copying records from Lively 188 - Navmesh Overhaul.esp
+Copying records from Open Strip Monorail - TGMIO - Navmesh Overhaul.esp
+Copying 2ELVBStation "Las Vegas Boulevard Station" [CELL:00110DB1]
+Copying [NAVM:00112538] (for 2ELVBStation "Las Vegas Boulevard Station" [CELL:00110DB1])
+Copying records from Open Strip Monorail- Navmesh Overhaul.esp
+Copying records from Real Open Strip - Navmesh Overhaul.esp
+Copying TheStripWorldNew "The Strip" [WRLD:0013B308]
+Copying [CELL:0013B310] (in TheStripWorldNew "The Strip" [WRLD:0013B308])
+Copying StripGomorrah [CELL:0013B32C] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at -1,1)
+Copying StripTops [CELL:0013B32D] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at -1,0)
+Copying StripUltraLuxe [CELL:0013B385] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at 0,-1)
+Copying StripEmbassy [CELL:0013B386] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at 0,-2)
+Copying [CELL:0013B387] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at 0,-3)
+Copying StripVault21 [CELL:0013B39E] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at -1,-1)
+Copying StripMA [CELL:0013B39F] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at -1,-2)
+Copying StripLucky38 [CELL:0013B3CD] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at 0,1)
+Copying StripStation [CELL:0013B3CE] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at 0,0)
+Copying [REFR:0013BABC] (places UltraLuxeDomeDoor "Door" [DOOR:0012A921] in GRUP Cell Persistent Children of [CELL:0013B310] (in TheStripWorldNew "The Strip" [WRLD:0013B308]) at 0,-1)
+Copying [REFR:0013BABD] (places UltraLuxeDomeDoor "Door" [DOOR:0012A921] in GRUP Cell Persistent Children of [CELL:0013B310] (in TheStripWorldNew "The Strip" [WRLD:0013B308]) at 0,-1)
+Copying [REFR:0013BABE] (places UltraLuxeDomeDoor "Door" [DOOR:0012A921] in GRUP Cell Persistent Children of [CELL:0013B310] (in TheStripWorldNew "The Strip" [WRLD:0013B308]) at 0,-1)
+Copying [REFR:0013BABF] (places UltraLuxeDomeDoor "Door" [DOOR:0012A921] in GRUP Cell Persistent Children of [CELL:0013B310] (in TheStripWorldNew "The Strip" [WRLD:0013B308]) at 0,-1)
+Copying vGOMHotelDoor01 [REFR:0013BB08] (places GomorrahHotelDoor01 "Metal Door" [DOOR:0012795A] in GRUP Cell Persistent Children of [CELL:0013B310] (in TheStripWorldNew "The Strip" [WRLD:0013B308]) at -1,1)
+Copying vGOMHotelDoor02 [REFR:0013BB1D] (places GomorrahHotelDoor01 "Metal Door" [DOOR:0012795A] in GRUP Cell Persistent Children of [CELL:0013B310] (in TheStripWorldNew "The Strip" [WRLD:0013B308]) at -1,1)
+Copying [NAVM:001482D9] (for StripTops [CELL:0013B32D] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at -1,0))
+Copying [NAVM:0014B0EE] (for StripUltraLuxe [CELL:0013B385] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at 0,-1))
+Copying [NAVM:0014B0EF] (for StripEmbassy [CELL:0013B386] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at 0,-2))
+Copying [NAVM:0014B0F0] (for [CELL:0013B387] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at 0,-3))
+Copying [NAVM:0014B11D] (for StripVault21 [CELL:0013B39E] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at -1,-1))
+Copying [NAVM:0014B11E] (for StripMA [CELL:0013B39F] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at -1,-2))
+Copying [NAVM:00151F68] (for StripGomorrah [CELL:0013B32C] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at -1,1))
+Copying VStripDoorMiddle1 [REFR:0016A14D] (places VStripGate "Gate" [DOOR:0016A151] in GRUP Cell Persistent Children of [CELL:0013B310] (in TheStripWorldNew "The Strip" [WRLD:0013B308]) at -1,1)
+Copying [NAVM:0016A153] (for StripVault21 [CELL:0013B39E] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at -1,-1))
+Copying [NAVM:0016A154] (for StripUltraLuxe [CELL:0013B385] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at 0,-1))
+Copying [NAVM:0016A155] (for StripGomorrah [CELL:0013B32C] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at -1,1))
+Copying [NAVM:0016C3D7] (for StripLucky38 [CELL:0013B3CD] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at 0,1))
+Copying [NAVM:00172798] (for StripStation [CELL:0013B3CE] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at 0,0))
+Copying [NAVM:00175F7F] (for StripVault21 [CELL:0013B39E] (in TheStripWorldNew "The Strip" [WRLD:0013B308] at -1,-1))
+Copying records from DC Anniversary - TGDCIO.esp
+Copying TUHannibalHouse "Hannibal's Home" [CELL:0602EE06]
+Copying [NAVM:06031EFA] (for zAnnandaleTalonHQ "Talon Company Camp" [CELL:0604363C])
+Copying zAnnandaleTalonHQ "Talon Company Camp" [CELL:0604363C]
+Copying zLenfantMadameJealles "Madame Jealle's" [CELL:060548C3]
+Copying [NAVM:060A5498] (for TUHannibalHouse "Hannibal's Home" [CELL:0602EE06])
+Copying records from DC Anniversary Navmesh Fixes.esp
+Copying records from TGMIO - Navmesh Overhaul.esp
+Copying NCRPrisonVisitorsCenter "Visitors Center" [CELL:0008D0D5]
+Copying WinsResidence "Wins Hideout" [CELL:000E2DBA]
+Copying [NAVM:000E5539] (for NewVegasMedicalClinicInterior "New Vegas Medical Clinic" [CELL:000ED19F])
+Copying 1EEastPumpStation "East Pump Station" [CELL:000E8F6F]
+Copying NewVegasMedicalClinicInterior "New Vegas Medical Clinic" [CELL:000ED19F]
+Copying IsaacHouseInterior "Isaac's House" [CELL:000F461A]
+Copying OrionMorenoHouse "Orion Moreno's House" [CELL:000FB680]
+Copying 1EHostetlerHome "Hostetler Home" [CELL:000FE889]
+Copying [REFR:000FE8A9] (places UshomDor01 "Door" [DOOR:0013EF2F] in GRUP Cell Persistent Children of 1EHostetlerHome "Hostetler Home" [CELL:000FE889])
+Copying NellisBarracks01 "Pearl's Barracks" [CELL:00102195]
+Copying FarmerShackInt01 "Wolfhorn Farmhouse" [CELL:001025E1]
+Copying RanchHouseInterior01 "Hunter's Farmhouse" [CELL:001037DF]
+Copying GSHouseInterior03 "Goodsprings Home" [CELL:00105619]
+Copying GSProspectorSaloonInterior "Prospector Saloon" [CELL:00106185]
+Copying [NAVM:0010747E] (for GSHouseInterior03 "Goodsprings Home" [CELL:00105619])
+Copying [NAVM:0010805D] (for NellisBarracks01 "Pearl's Barracks" [CELL:00102195])
+Copying [NAVM:0010A1DA] (for GSProspectorSaloonInterior "Prospector Saloon" [CELL:00106185])
+Copying VOVWinsResidenceToWSDoorREF [REFR:0013AE58] (places OffDoorWoodStatic "Door" [DOOR:001227B9] in GRUP Cell Persistent Children of WinsResidence "Wins Hideout" [CELL:000E2DBA])
+Copying 2CCampGolfMisfitsTent "Misfits' Tent" [CELL:001671F0]
+Copying [NAVM:001671F2] (for 2CCampGolfMisfitsTent "Misfits' Tent" [CELL:001671F0])
+Copying [NAVM:00169E0E] (for RanchHouseInterior01 "Hunter's Farmhouse" [CELL:001037DF])
+Copying [NAVM:001720DE] (for WinsResidence "Wins Hideout" [CELL:000E2DBA])
+Copying [NAVM:001788B6] (for NCRPrisonVisitorsCenter "Visitors Center" [CELL:0008D0D5])
+Copying [NAVM:00179167] (for OrionMorenoHouse "Orion Moreno's House" [CELL:000FB680])
+Copying [NAVM:00179175] (for 1EEastPumpStation "East Pump Station" [CELL:000E8F6F])
+Copying [NAVM:00179179] (for FarmerShackInt01 "Wolfhorn Farmhouse" [CELL:001025E1])
+Copying [NAVM:0017918B] (for IsaacHouseInterior "Isaac's House" [CELL:000F461A])
+Copying records from Trooper's Uncut Merge - Mojave Scenery Overhaul.esp
+Copying HooverDamExtWest03 [CELL:000DDD22] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,7)
+Copying HooverDamExtWest01 [CELL:000DDD2B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 16,6)
+Copying [NAVM:0013316F] (for HooverDamExtWest01 [CELL:000DDD2B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 16,6))
+Copying [NAVM:00138592] (for HooverDamExtWest03 [CELL:000DDD22] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,7))
+Copying records from Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Copying [NAVM:000CE217] (for [CELL:000E19C1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -12,-4))
+Copying [CELL:000DA9B0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,34)
+Copying [CELL:000DA9B1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,34)
+Copying [CELL:000DA9B2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,34)
+Copying [CELL:000DA9B9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,33)
+Copying [CELL:000DA9C4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,32)
+Copying [CELL:000DAC88] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,7)
+Copying [CELL:000DAC89] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -2,7)
+Copying [CELL:000DAC8A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -3,7)
+Copying SafehouseNCR [CELL:000DAC90] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,6)
+Copying [CELL:000DAC98] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,5)
+Copying [CELL:000DACA2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -3,4)
+Copying [CELL:000DACA5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -6,4)
+Copying [CELL:000DACAB] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -4,3)
+Copying [CELL:000DACB2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -3,2)
+Copying [CELL:000DACB8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,1)
+Copying [CELL:000DACB9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,0)
+Copying [CELL:000DACD4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,30)
+Copying [CELL:000DACDC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,29)
+Copying SunsetSarsaparillaHeadquarters [CELL:000DAD21] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,20)
+Copying [CELL:000DADAA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,3)
+Copying [CELL:000DADC7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,0)
+Copying [CELL:000DAE3B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -20,17)
+Copying [CELL:000DAE3C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -21,17)
+Copying [CELL:000DAE3D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -22,17)
+Copying [CELL:000DAE43] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -20,16)
+Copying [CELL:000DAE44] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -21,16)
+Copying [CELL:000DAE51] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -18,14)
+Copying [CELL:000DAE52] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -19,14)
+Copying [CELL:000DAE58] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -17,13)
+Copying [CELL:000DAE59] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -18,13)
+Copying [CELL:000DAEB3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -20,2)
+Copying [CELL:000DAEBC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -19,1)
+Copying [CELL:000DAEF2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -25,25)
+Copying [CELL:000DAF3A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -26,16)
+Copying [CELL:000DDCC1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 18,19)
+Copying [CELL:000DDCD0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 19,17)
+Copying [CELL:000DDCD2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,17)
+Copying [CELL:000DDCDA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,16)
+Copying CallvilleBay [CELL:000DDCDB] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 16,16)
+Copying [CELL:000DDCE3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 16,15)
+Copying [CELL:000DDCF1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 18,13)
+Copying [CELL:000DDCF2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,13)
+Copying HooverDamExtPowerPlant02 [CELL:000DDD3A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,4)
+Copying [CELL:000DDD41] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 18,3)
+Copying HooverDamExtPowerPlant03 [CELL:000DDD42] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,3)
+Copying [CELL:000DDD43] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 16,3)
+Copying HooverDamExtPowerPlant04 [CELL:000DDD4A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,2)
+Copying [CELL:000DDD4B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 16,2)
+Copying [CELL:000DDD9A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,24)
+Copying [CELL:000DDDA2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,23)
+Copying [CELL:000DDDA7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 12,22)
+Copying [CELL:000DDDA9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,22)
+Copying [CELL:000DDDAB] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,22)
+Copying [CELL:000DDDAE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,21)
+Copying [CELL:000DDDB3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,21)
+Copying [CELL:000DDDB6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,20)
+Copying [CELL:000DDDCB] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,18)
+Copying [CELL:000DDDD2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,17)
+Copying [CELL:000DDDD3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,17)
+Copying [CELL:000DDDD7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 12,16)
+Copying [CELL:000DDDDC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,15)
+Copying [CELL:000DDDDE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,15)
+Copying [CELL:000DDDE6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,14)
+Copying [CELL:000DDDE7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 12,14)
+Copying [CELL:000DDDF4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,12)
+Copying [CELL:000DDDF6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,12)
+Copying [CELL:000DDDFC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,11)
+Copying [CELL:000DDDFD] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,11)
+Copying [CELL:000DDDFE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,11)
+Copying [CELL:000DDDFF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 12,11)
+Copying [CELL:000DDE05] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,10)
+Copying [CELL:000DDE06] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,10)
+Copying [CELL:000DDE07] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 12,10)
+Copying BoulderBeachCampground [CELL:000DDE0E] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,9)
+Copying [CELL:000DDE11] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,9)
+Copying [CELL:000DDE3A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,4)
+Copying [CELL:000DDE42] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,3)
+Copying [CELL:000DDE43] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,3)
+Copying [CELL:000DDE45] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,2)
+Copying [CELL:000DDE4A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,2)
+Copying [CELL:000DDE4C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,1)
+Copying [CELL:000DDE55] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 11,0)
+Copying [CELL:000DDE56] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,1)
+Copying SLElDoradoGas [CELL:000DDE57] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,0)
+Copying [CELL:000DDE58] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,1)
+Copying [CELL:000DDE59] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,0)
+Copying [CELL:000DDE70] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 3,29)
+Copying [CELL:000DDE77] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,28)
+Copying [CELL:000DDE7F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,27)
+Copying SLMoleRatRanch [CELL:000DDE82] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,27)
+Copying [CELL:000DDE83] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,27)
+Copying [CELL:000DDE87] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,26)
+Copying [CELL:000DDE88] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 3,26)
+Copying [CELL:000DDE89] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,26)
+Copying [CELL:000DDE8A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,26)
+Copying [CELL:000DDE91] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,25)
+Copying [CELL:000DDE92] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,25)
+Copying [CELL:000DDE97] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,24)
+Copying [CELL:000DDE98] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 3,24)
+Copying [CELL:000DDE99] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,24)
+Copying [CELL:000DDE9E] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,23)
+Copying [CELL:000DDEA4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,22)
+Copying [CELL:000DDEA5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,22)
+Copying [CELL:000DDEAC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,21)
+Copying [CELL:000DDEAD] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,21)
+Copying [CELL:000DDEB4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,20)
+Copying [CELL:000DDEB5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,20)
+Copying [CELL:000DDEB6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,20)
+Copying Vault34 [CELL:000DDEB7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,20)
+Copying [CELL:000DDEB8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 3,20)
+Copying [CELL:000DDEBC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,19)
+Copying [CELL:000DDEBD] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,19)
+Copying [CELL:000DDEBE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,19)
+Copying [CELL:000DDEBF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,19)
+Copying [CELL:000DDEC5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,18)
+Copying CannibalJohnsons [CELL:000DDEC7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,18)
+Copying [CELL:000DDEDF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,15)
+Copying [CELL:000DDEF3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,13)
+Copying [CELL:000DDF01] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,11)
+Copying [CELL:000DDF0D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,9)
+Copying [CELL:000DDF16] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,8)
+Copying [CELL:000DDF17] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,8)
+Copying [CELL:000DDF1F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,7)
+Copying [CELL:000DDF23] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,7)
+Copying [CELL:000DDF27] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,6)
+Copying [CELL:000DDF2A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,6)
+Copying [CELL:000DDF2B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,6)
+Copying BlackMountainScenic [CELL:000DDF33] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,5)
+Copying [CELL:000DDF34] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,4)
+Copying BlackMountain [CELL:000DDF3A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,4)
+Copying BlackMountainVillage1 [CELL:000DDF3B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,4)
+Copying [CELL:000DDF3D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,3)
+Copying [CELL:000DDF42] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,3)
+Copying [CELL:000DDF4B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,2)
+Copying [CELL:000DDF4D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,0)
+Copying [CELL:000DDF4F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,0)
+Copying [CELL:000DDF58] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,1)
+Copying BlackMountainSummit [CELL:000DDF59] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,1)
+Copying [CELL:000DDF5B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,0)
+Copying [CELL:000DE906] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 25,-27)
+Copying [CELL:000DE907] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 24,-27)
+Copying [CELL:000DE94F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 16,-4)
+Copying [CELL:000DE96C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 19,-8)
+Copying [CELL:000DE96D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 18,-8)
+Copying [CELL:000DE975] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 18,-9)
+Copying [CELL:000DE976] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,-9)
+Copying [CELL:000DE983] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 20,-11)
+Copying [CELL:000DE98B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 20,-12)
+Copying [CELL:000DE98C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 19,-12)
+Copying [CELL:000DE992] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 21,-13)
+Copying [CELL:000DE993] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 20,-13)
+Copying [CELL:000DE994] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 19,-13)
+Copying [CELL:000DE99B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 20,-14)
+Copying [CELL:000DE9D2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 21,-21)
+Copying [CELL:000DE9DA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 21,-22)
+Copying [CELL:000DEA03] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 20,-27)
+Copying [CELL:000DEA10] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 23,-29)
+Copying [CELL:000DEA12] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 21,-29)
+Copying [CELL:000DEA36] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,-1)
+Copying [CELL:000DEA37] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-1)
+Copying [CELL:000DEA3E] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,-2)
+Copying [CELL:000DEA3F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-2)
+Copying [CELL:000DEA40] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-3)
+Copying CampForlornHope [CELL:000DEA41] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,-3)
+Copying [CELL:000DEA46] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,-3)
+Copying [CELL:000DEA47] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-3)
+Copying [CELL:000DEA48] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-4)
+Copying [CELL:000DEA49] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,-4)
+Copying [CELL:000DEA4F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-4)
+Copying [CELL:000DEA50] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-5)
+Copying [CELL:000DEA68] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-8)
+Copying [CELL:000DEAC7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-19)
+Copying [CELL:000DEACF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-20)
+Copying SLGoldMine02 [CELL:000DEAD7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-21)
+Copying [CELL:000DEAE7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-23)
+Copying [CELL:000DEB30] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-1)
+Copying [CELL:000DEB38] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-2)
+Copying [CELL:000DEB39] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-2)
+Copying [CELL:000DEB3A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,-2)
+Copying [CELL:000DEB40] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-3)
+Copying [CELL:000DEBB1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-17)
+Copying [CELL:000DEBB2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,-17)
+Copying [CELL:000DEBB3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,-17)
+Copying [CELL:000DEBB9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-18)
+Copying [CELL:000DEBC2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,-19)
+Copying [CELL:000DEBC8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-20)
+Copying [CELL:000DEBD0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-21)
+Copying BlackMountainCentaurCrater [CELL:000E18A6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,-1)
+Copying [CELL:000E1916] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,-15)
+Copying SLCavern02 [CELL:000E1931] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -4,-18)
+Copying SLCoyoteDen [CELL:000E193D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,-19)
+Copying [CELL:000E194A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -5,-21)
+Copying [CELL:000E197F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -2,-28)
+Copying [CELL:000E1986] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,-29)
+Copying [CELL:000E19C0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,-4)
+Copying [CELL:000E19C1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -12,-4)
+Copying [CELL:000E19C7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,-5)
+Copying [CELL:000E19C8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,-5)
+Copying [CELL:000E19C9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -12,-5)
+Copying SLJeanSkyDiving [CELL:000E19CA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,-5)
+Copying [CELL:000E19CF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,-6)
+Copying [CELL:000E19D0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,-6)
+Copying [CELL:000E19D1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -12,-6)
+Copying NCRCF [CELL:000E19D6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,-7)
+Copying [CELL:000E19D8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,-7)
+Copying [CELL:000E1A1C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -15,-15)
+Copying [CELL:000E1A21] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -12,-16)
+Copying PrimmHouses3 [CELL:000E1A23] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -14,-16)
+Copying [CELL:000E1A24] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -15,-16)
+Copying [CELL:000E1A25] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,-16)
+Copying [CELL:000E1A2C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -15,-17)
+Copying [CELL:000E1A7F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,-28)
+Copying [CELL:000E1A80] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,-28)
+Copying [CELL:000E1A83] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -14,-28)
+Copying [CELL:000E1A88] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,-29)
+Copying BlackMountainExt1Door [REFR:000E618A] (places IndDoorSmAnim01 "Door" [DOOR:000463CE] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 0,1)
+Copying [NAVM:000E89A8] (for [CELL:000E19D1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -12,-6))
+Copying [NAVM:000E89A9] (for [CELL:000E19D0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,-6))
+Copying [NAVM:000E89B1] (for [CELL:000E19C8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,-5))
+Copying [NAVM:000E90AF] (for [CELL:000E19D8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,-7))
+Copying [NAVM:000E90CA] (for [CELL:000E19C7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,-5))
+Copying [NAVM:000EAB13] (for [CELL:000DACB2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -3,2))
+Copying [NAVM:000EB8D0] (for [CELL:000DEA4F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-4))
+Copying [NAVM:000EB8D2] (for [CELL:000DEA47] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-3))
+Copying [NAVM:000EB8D3] (for [CELL:000DEA46] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,-3))
+Copying [NAVM:000EB8D4] (for [CELL:000DEA3F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-2))
+Copying [NAVM:000EB8D5] (for [CELL:000DEA3E] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,-2))
+Copying [NAVM:000EB8D6] (for [CELL:000DEA37] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-1))
+Copying [NAVM:000EB8E2] (for [CELL:000DEB40] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-3))
+Copying [NAVM:000EB8EA] (for [CELL:000DEB3A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,-2))
+Copying [NAVM:000EB8ED] (for [CELL:000DEB39] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-2))
+Copying [NAVM:000EB8EE] (for [CELL:000DEB38] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-2))
+Copying [NAVM:000EB8FC] (for [CELL:000DDE59] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,0))
+Copying [NAVM:000EB8FD] (for [CELL:000DDE58] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,1))
+Copying [NAVM:000EB8FF] (for [CELL:000DDE4A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,2))
+Copying [NAVM:000EB900] (for [CELL:000DDE43] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,3))
+Copying [NAVM:000EB901] (for [CELL:000DDE42] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,3))
+Copying [NAVM:000EB903] (for [CELL:000DDE3A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,4))
+Copying [NAVM:000EB911] (for [CELL:000DDF4F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,0))
+Copying [NAVM:000EB922] (for [CELL:000DDF3D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,3))
+Copying [NAVM:000EB92A] (for [CELL:000DDF34] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,4))
+Copying [NAVM:000EC051] (for [CELL:000DDF58] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,1))
+Copying [NAVM:000EC054] (for BlackMountain [CELL:000DDF3A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,4))
+Copying [NAVM:000EC9C5] (for [CELL:000DDF27] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,6))
+Copying [NAVM:000EC9C8] (for [CELL:000DDF2B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,6))
+Copying [NAVM:000ECE94] (for [CELL:000DDF5B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,0))
+Copying [NAVM:000ECE99] (for BlackMountainSummit [CELL:000DDF59] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,1))
+Copying [NAVM:000ED46F] (for BlackMountainCentaurCrater [CELL:000E18A6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,-1))
+Copying [NAVM:000ED47A] (for [CELL:000DACB9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,0))
+Copying [NAVM:000ED4F9] (for [CELL:000DDF1F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,7))
+Copying [NAVM:000ED4FE] (for [CELL:000DDF17] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,8))
+Copying [NAVM:000ED4FF] (for [CELL:000DDF16] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,8))
+Copying [NAVM:000ED503] (for [CELL:000DDF0D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,9))
+Copying [NAVM:000ED68F] (for [CELL:000DDF42] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,3))
+Copying [NAVM:000ED690] (for [CELL:000DDF4B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,2))
+Copying [NAVM:000ED93C] (for [CELL:000DAC98] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,5))
+Copying [NAVM:000ED93E] (for SafehouseNCR [CELL:000DAC90] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,6))
+Copying [NAVM:000ED941] (for [CELL:000DDF2A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,6))
+Copying [NAVM:000EDA18] (for [CELL:000DDF23] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,7))
+Copying [NAVM:000F051B] (for [CELL:000DACAB] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -4,3))
+Copying [NAVM:000F0661] (for [CELL:000DADAA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,3))
+Copying [NAVM:001050B7] (for [CELL:000DEBD0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-21))
+Copying [NAVM:001050BF] (for [CELL:000DEBC8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-20))
+Copying [NAVM:001050C8] (for [CELL:000DEBB2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,-17))
+Copying [NAVM:001050C9] (for [CELL:000DEBB1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-17))
+Copying [NAVM:00105115] (for [CELL:000DEBB9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-18))
+Copying [NAVM:00121080] (for [CELL:000DEA48] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-4))
+Copying [NAVM:00129CF3] (for [CELL:000DEA49] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,-4))
+Copying [NAVM:0012B501] (for [CELL:000DEA68] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-8))
+Copying [NAVM:0012B993] (for [CELL:000DEA40] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-3))
+Copying [NAVM:001350DD] (for [CELL:000DDCD2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,17))
+Copying [NAVM:001350EE] (for CallvilleBay [CELL:000DDCDB] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 16,16))
+Copying [NAVM:0013A824] (for [CELL:000DDEF3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,13))
+Copying [NAVM:0013A82D] (for [CELL:000DDF01] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,11))
+Copying [NAVM:0013A839] (for [CELL:000DDE07] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 12,10))
+Copying [NAVM:0013E34F] (for Vault34 [CELL:000DDEB7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,20))
+Copying [NAVM:0014B07F] (for [CELL:000DAEF2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -25,25))
+Copying [NAVM:0014D235] (for [CELL:000DAE3D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -22,17))
+Copying [NAVM:0014E72D] (for [CELL:000DAE3C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -21,17))
+Copying [NAVM:0014E72E] (for [CELL:000DAE3B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -20,17))
+Copying [NAVM:0014E73B] (for [CELL:000DAE58] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -17,13))
+Copying [NAVM:0014E740] (for [CELL:000DAE59] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -18,13))
+Copying [NAVM:0014E741] (for [CELL:000DAE51] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -18,14))
+Copying [NAVM:0014E746] (for [CELL:000DAE43] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -20,16))
+Copying [NAVM:0014ED8F] (for [CELL:000DAE51] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -18,14))
+Copying [NAVM:0014F1A9] (for [CELL:000DAE3C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -21,17))
+Copying [NAVM:001521CD] (for [CELL:000DDE56] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,1))
+Copying [NAVM:001521E1] (for [CELL:000DEA48] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-4))
+Copying [NAVM:00157E5E] (for [CELL:000E1A25] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,-16))
+Copying [NAVM:0015C142] (for SLCoyoteDen [CELL:000E193D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -8,-19))
+Copying [NAVM:0015E9FC] (for [CELL:000DDE70] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 3,29))
+Copying [NAVM:0015EA04] (for [CELL:000DDE7F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,27))
+Copying [NAVM:0015EA07] (for SLMoleRatRanch [CELL:000DDE82] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,27))
+Copying [NAVM:0015EA08] (for SLMoleRatRanch [CELL:000DDE82] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,27))
+Copying [NAVM:0015EA0A] (for SLMoleRatRanch [CELL:000DDE82] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,27))
+Copying [NAVM:0015EA0C] (for [CELL:000DDE87] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,26))
+Copying [NAVM:0015EA0D] (for [CELL:000DDE88] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 3,26))
+Copying [NAVM:0015EA0E] (for [CELL:000DDE89] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,26))
+Copying [NAVM:0015EA0F] (for [CELL:000DDE8A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,26))
+Copying [NAVM:0015EA10] (for [CELL:000DDE8A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,26))
+Copying [NAVM:0015EA16] (for [CELL:000DDE91] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,25))
+Copying [NAVM:0015EA1A] (for [CELL:000DDE97] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,24))
+Copying [NAVM:0015EA1B] (for [CELL:000DDE98] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 3,24))
+Copying [NAVM:0015EA27] (for [CELL:000DACD4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,30))
+Copying [NAVM:0015EA2F] (for [CELL:000DACDC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,29))
+Copying [NAVM:0015EA91] (for [CELL:000DDE99] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 2,24))
+Copying [NAVM:0015F89E] (for [CELL:000DDEB8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 3,20))
+Copying [NAVM:0015F89F] (for [CELL:000DDEB8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 3,20))
+Copying [NAVM:00163493] (for [CELL:000DE96D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 18,-8))
+Copying [NAVM:00163494] (for [CELL:000DE96C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 19,-8))
+Copying [NAVM:001634AB] (for [CELL:000DE94F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 16,-4))
+Copying [NAVM:001634DF] (for [CELL:000DE99B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 20,-14))
+Copying [NAVM:001634E6] (for [CELL:000DE994] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 19,-13))
+Copying [NAVM:001634E7] (for [CELL:000DE993] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 20,-13))
+Copying [NAVM:001634EE] (for [CELL:000DE98C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 19,-12))
+Copying [NAVM:001634EF] (for [CELL:000DE98B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 20,-12))
+Copying [NAVM:001634F4] (for [CELL:000DE983] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 20,-11))
+Copying [NAVM:001634FB] (for [CELL:000DE976] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,-9))
+Copying [NAVM:001634FC] (for [CELL:000DE975] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 18,-9))
+Copying [NAVM:001634FF] (for [CELL:000DEA50] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-5))
+Copying [NAVM:00163500] (for [CELL:000DEA40] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-3))
+Copying [NAVM:0016357F] (for SLElDoradoGas [CELL:000DDE57] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,0))
+Copying [NAVM:00163580] (for [CELL:000DDE55] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 11,0))
+Copying [NAVM:001639CC] (for CampForlornHope [CELL:000DEA41] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,-3))
+Copying [NAVM:00163E5C] (for [CELL:000DEBB3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,-17))
+Copying [NAVM:00163E62] (for [CELL:000DEBC2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,-19))
+Copying [NAVM:00164C1C] (for [CELL:000DEA03] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 20,-27))
+Copying [NAVM:00164C30] (for [CELL:000DEA10] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 23,-29))
+Copying [NAVM:00164C32] (for [CELL:000DEA12] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 21,-29))
+Copying [NAVM:00164C3D] (for [CELL:000DE906] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 25,-27))
+Copying [NAVM:00164C43] (for [CELL:000DE907] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 24,-27))
+Copying [NAVM:00164EA0] (for [CELL:000E194A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -5,-21))
+Copying [NAVM:00165286] (for [CELL:000DDE9E] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,23))
+Copying [NAVM:00165287] (for [CELL:000DDEA4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,22))
+Copying [NAVM:00165288] (for [CELL:000DDEA5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,22))
+Copying [NAVM:0016528B] (for [CELL:000DDEAC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,21))
+Copying [NAVM:0016528C] (for [CELL:000DDEAD] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,21))
+Copying [NAVM:00165291] (for [CELL:000DDEB4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,20))
+Copying [NAVM:00165292] (for [CELL:000DDEB5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,20))
+Copying [NAVM:00165296] (for [CELL:000DDEB6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,20))
+Copying [NAVM:0016529B] (for [CELL:000DDEBC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,19))
+Copying [NAVM:0016529C] (for [CELL:000DDEBD] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,19))
+Copying [NAVM:0016529D] (for [CELL:000DDEBD] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,19))
+Copying [NAVM:0016529E] (for [CELL:000DDEBE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,19))
+Copying [NAVM:0016529F] (for [CELL:000DDEBE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,19))
+Copying [NAVM:001652A3] (for [CELL:000DDEBF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,19))
+Copying [NAVM:001652A4] (for [CELL:000DDEBF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,19))
+Copying [NAVM:001652A7] (for [CELL:000DDEC5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,18))
+Copying [NAVM:001652AA] (for CannibalJohnsons [CELL:000DDEC7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,18))
+Copying [NAVM:001652B8] (for [CELL:000DDDDC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,15))
+Copying [NAVM:001652BA] (for [CELL:000DDDDE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,15))
+Copying [NAVM:001652C0] (for [CELL:000DDDE6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,14))
+Copying [NAVM:001652C1] (for [CELL:000DDDE7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 12,14))
+Copying [NAVM:001652C9] (for [CELL:000DDDA2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,23))
+Copying [NAVM:001652CB] (for [CELL:000DDDA9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,22))
+Copying [NAVM:001652CD] (for [CELL:000DDDAB] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,22))
+Copying [NAVM:001652D0] (for [CELL:000DDDB3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,21))
+Copying [NAVM:001652DB] (for [CELL:000DDDCB] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,18))
+Copying [NAVM:001652E0] (for [CELL:000DDDD3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,17))
+Copying [NAVM:001652E2] (for [CELL:000DDD9A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,24))
+Copying [NAVM:001652E9] (for [CELL:000DDCF1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 18,13))
+Copying [NAVM:001652EA] (for [CELL:000DDCF2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,13))
+Copying [NAVM:0016541D] (for [CELL:000DE9D2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 21,-21))
+Copying [NAVM:00165430] (for [CELL:000DE9DA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 21,-22))
+Copying [NAVM:00165799] (for [CELL:000E1A7F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,-28))
+Copying [NAVM:001657A2] (for [CELL:000E1A83] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -14,-28))
+Copying [NAVM:001657A8] (for [CELL:000E1A88] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,-29))
+Copying [NAVM:00165849] (for [CELL:000DDDF4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,12))
+Copying [NAVM:0016584B] (for [CELL:000DDDF6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,12))
+Copying [NAVM:00165856] (for [CELL:000DDDFC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,11))
+Copying [NAVM:00165857] (for [CELL:000DDDFD] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,11))
+Copying [NAVM:00165859] (for [CELL:000DDDFE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,11))
+Copying [NAVM:0016585A] (for [CELL:000DDDFF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 12,11))
+Copying [NAVM:00165870] (for [CELL:000DDDA7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 12,22))
+Copying [NAVM:00165878] (for [CELL:000DDDAE] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,21))
+Copying [NAVM:0016587D] (for [CELL:000DDDB6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,20))
+Copying [NAVM:00165891] (for [CELL:000DDDD7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 12,16))
+Copying [NAVM:0016699A] (for [CELL:000DDCC1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 18,19))
+Copying [NAVM:001669A2] (for [CELL:000DDCE3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 16,15))
+Copying [NAVM:001669A3] (for [CELL:000DDCDA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,16))
+Copying [NAVM:00166DA8] (for SunsetSarsaparillaHeadquarters [CELL:000DAD21] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,20))
+Copying [NAVM:00169039] (for [CELL:000DAF3A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -26,16))
+Copying [NAVM:001690A3] (for [CELL:000DA9B1] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,34))
+Copying [NAVM:001690A4] (for [CELL:000DA9B2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,34))
+Copying [NAVM:001690A7] (for [CELL:000DA9B9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,33))
+Copying [NAVM:001690C2] (for [CELL:000DA9B0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,34))
+Copying [NAVM:001690C9] (for [CELL:000DA9C4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,32))
+Copying [NAVM:0016AD1F] (for NCRCF [CELL:000E19D6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -9,-7))
+Copying [NAVM:0016AEEE] (for [CELL:000E19C7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,-5))
+Copying [NAVM:0016AEEF] (for [CELL:000E19CF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -10,-6))
+Copying [NAVM:0016AEF0] (for [CELL:000E19D0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,-6))
+Copying [NAVM:0016AF44] (for [CELL:000DAC8A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -3,7))
+Copying [NAVM:0016AF78] (for [CELL:000DACA2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -3,4))
+Copying [NAVM:0016AF7B] (for [CELL:000DACA2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -3,4))
+Copying [NAVM:0016AF81] (for [CELL:000DACA5] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -6,4))
+Copying [NAVM:0016AFEC] (for [CELL:000DAE52] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -19,14))
+Copying [NAVM:0016B034] (for [CELL:000DAEB3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -20,2))
+Copying [NAVM:0016B2CF] (for [CELL:000E1A2C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -15,-17))
+Copying [NAVM:0016B329] (for BlackMountainScenic [CELL:000DDF33] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,5))
+Copying [NAVM:0016B32A] (for BlackMountainScenic [CELL:000DDF33] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,5))
+Copying [NAVM:0016B32E] (for BlackMountainVillage1 [CELL:000DDF3B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,4))
+Copying [NAVM:0016B333] (for [CELL:000DDF4D] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,0))
+Copying [NAVM:0016B348] (for [CELL:000DDE11] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 10,9))
+Copying [NAVM:0016B34C] (for [CELL:000DEB30] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-1))
+Copying [NAVM:0016B353] (for [CELL:000DEA36] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,-1))
+Copying [NAVM:0016B355] (for [CELL:000DAC89] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -2,7))
+Copying [NAVM:0016B35B] (for [CELL:000E19C0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,-4))
+Copying [NAVM:0016B35C] (for [CELL:000E19C9] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -12,-5))
+Copying [NAVM:0016B5F4] (for [CELL:000DDE05] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,10))
+Copying [NAVM:0016B5F5] (for [CELL:000DDE06] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,10))
+Copying [NAVM:0016B613] (for HooverDamExtPowerPlant02 [CELL:000DDD3A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,4))
+Copying [NAVM:0016B614] (for HooverDamExtPowerPlant02 [CELL:000DDD3A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,4))
+Copying [NAVM:0016B615] (for HooverDamExtPowerPlant02 [CELL:000DDD3A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,4))
+Copying [NAVM:0016B619] (for [CELL:000DDD41] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 18,3))
+Copying [NAVM:0016B61A] (for HooverDamExtPowerPlant03 [CELL:000DDD42] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,3))
+Copying [NAVM:0016B61B] (for HooverDamExtPowerPlant03 [CELL:000DDD42] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,3))
+Copying [NAVM:0016B61C] (for HooverDamExtPowerPlant03 [CELL:000DDD42] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,3))
+Copying [NAVM:0016B61D] (for [CELL:000DDD43] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 16,3))
+Copying [NAVM:0016B622] (for HooverDamExtPowerPlant04 [CELL:000DDD4A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 17,2))
+Copying [NAVM:0016C2ED] (for BoulderBeachCampground [CELL:000DDE0E] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 13,9))
+Copying [NAVM:0016C353] (for [CELL:000E1A80] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -11,-28))
+Copying [NAVM:0016D53E] (for [CELL:000E1986] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,-29))
+Copying [NAVM:0016D5D6] (for [CELL:000DDE77] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,28))
+Copying [NAVM:00170FAC] (for [CELL:000E197F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -2,-28))
+Copying [NAVM:00170FCD] (for [CELL:000DEAE7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-23))
+Copying [NAVM:00170FD3] (for [CELL:000DEACF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-20))
+Copying [NAVM:00170FD4] (for SLGoldMine02 [CELL:000DEAD7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-21))
+Copying [NAVM:0017126A] (for [CELL:000DDE45] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 14,2))
+Copying [NAVM:0017126E] (for [CELL:000DDE4C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,1))
+Copying [NAVM:0017147E] (for [CELL:000DDD4B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 16,2))
+Copying [NAVM:001714DA] (for [CELL:000DE992] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 21,-13))
+Copying [NAVM:001714DB] (for [CELL:000DE993] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 20,-13))
+Copying [NAVM:00172B56] (for [CELL:000E1916] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,-15))
+Copying [NAVM:0017350C] (for [CELL:000DAE44] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -21,16))
+Copying [NAVM:00173FF6] (for [CELL:000DACB8] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,1))
+Copying [NAVM:00174D8D] (for [CELL:000DEAC7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-19))
+Copying [NAVM:00175032] (for [CELL:000DDCD0] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 19,17))
+Copying [NAVM:00175A80] (for SLCavern02 [CELL:000E1931] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -4,-18))
+Copying [NAVM:00176314] (for [CELL:000DDDD2] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,17))
+Copying [NAVM:00177B54] (for [CELL:000E1A1C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -15,-15))
+Copying [NAVM:00177B55] (for [CELL:000E1A1C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -15,-15))
+Copying [NAVM:00177B5A] (for [CELL:000E1A21] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -12,-16))
+Copying [NAVM:00177B5E] (for PrimmHouses3 [CELL:000E1A23] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -14,-16))
+Copying [NAVM:00177B5F] (for [CELL:000E1A24] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -15,-16))
+Copying [NAVM:00177B60] (for [CELL:000E1A24] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -15,-16))
+Copying [NAVM:00177B62] (for SLJeanSkyDiving [CELL:000E19CA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,-5))
+Copying [NAVM:00177BC8] (for [CELL:000DDE92] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,25))
+Copying [NAVM:00177F78] (for [CELL:000DAEBC] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -19,1))
+Copying [NAVM:00178894] (for [CELL:000DADC7] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,0))
+Copying [NAVM:00178DA2] (for [CELL:000DDE83] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 0,27))
+Copying [NAVM:001790EE] (for [CELL:000DEA48] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,-4))
+Copying [NAVM:00179735] (for [CELL:000DEA36] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,-1))
+Copying [NAVM:00179736] (for [CELL:000DEA3F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 8,-2))
+Copying [NAVM:00179737] (for [CELL:000DDE58] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 9,1))
+Copying [NAVM:00179740] (for [CELL:000DAC88] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -1,7))
+Copying [NAVM:0017ADD3] (for [CELL:000DDEDF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 4,15))
+Copying [NAVM:1E012CD1] (for [CELL:000DDDD4] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 15,16))
+Copying [NAVM:1E01806A] (for [CELL:000DE99B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 20,-14))
+Copying [NAVM:1E025D49] (for BlackMountain [CELL:000DDF3A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,4))
+Copying [NAVM:1E025D4A] (for BlackMountain [CELL:000DDF3A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 1,4))
+Copying records from Trooper's Uncut Merge - Navmesh Overhaul.esp
+Copying [CELL:0008432F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-6)
+Copying [CELL:00084330] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-7)
+Copying [CELL:00084343] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-7)
+Copying NovacHotel [CELL:00084348] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,-8)
+Copying Goodsprings [CELL:000DAEBB] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -18,0)
+Copying [CELL:000DDF51] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,0)
+Copying [CELL:000E195C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -7,-23)
+Copying SLPowderGangerCampWest [CELL:000E19D3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -14,-6)
+Copying [CELL:000E1A02] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,-12)
+Copying [CELL:000E1A09] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -12,-13)
+Copying PrimmBisonHotel [CELL:000E1A0A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,-13)
+Copying PrimmCentral [CELL:000E1A0B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -14,-13)
+Copying [CELL:000E1A12] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,-14)
+Copying Primm [CELL:000E1A13] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -14,-14)
+Copying PrimmNCRBase [CELL:000E1A15] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,-14)
+Copying [CELL:000E1AA6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -17,-1)
+Copying MojaveOutpost [CELL:000E1B6A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -21,-25)
+Copying [NAVM:000EAC1B] (for [CELL:0008432F] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-6))
+Copying OVCentralSewers01 "Central Sewers" [CELL:0012BE12]
+Copying WastelandNVmini "Mojave Wasteland" [WRLD:00148C05]
+Copying McCarranSouthGateMini [CELL:001498EA] (in WastelandNVmini "Mojave Wasteland" [WRLD:00148C05] at 1,-9)
+Copying [NAVM:0014E294] (for [CELL:00084330] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 7,-7))
+Copying [NAVM:00153A1F] (for [CELL:00084343] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 6,-7))
+Copying [NAVM:00155527] (for NovacHotel [CELL:00084348] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,-8))
+Copying [NAVM:0016A8A6] (for McCarranSouthGateMini [CELL:001498EA] (in WastelandNVmini "Mojave Wasteland" [WRLD:00148C05] at 1,-9))
+Copying [NAVM:0016B2F0] (for MojaveOutpost [CELL:000E1B6A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -21,-25))
+Copying [NAVM:0017698B] (for [CELL:000E195C] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -7,-23))
+Copying [NAVM:00177B1A] (for [CELL:000E1A02] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,-12))
+Copying [NAVM:00177B29] (for [CELL:000E1A09] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -12,-13))
+Copying [NAVM:00177B2B] (for PrimmBisonHotel [CELL:000E1A0A] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,-13))
+Copying [NAVM:00177B2D] (for PrimmCentral [CELL:000E1A0B] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -14,-13))
+Copying [NAVM:00177B39] (for [CELL:000E1A12] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -13,-14))
+Copying [NAVM:00177B3E] (for Primm [CELL:000E1A13] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -14,-14))
+Copying [NAVM:00177B44] (for PrimmNCRBase [CELL:000E1A15] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -16,-14))
+Copying [NAVM:00177B63] (for SLPowderGangerCampWest [CELL:000E19D3] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -14,-6))
+Copying [NAVM:00177CB5] (for [CELL:000E1AA6] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -17,-1))
+Copying [NAVM:00177F70] (for Goodsprings [CELL:000DAEBB] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -18,0))
+Copying [NAVM:0017935E] (for OVCentralSewers01 "Central Sewers" [CELL:0012BE12])
+Copying [NAVM:0017B367] (for [CELL:000DDF51] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at 5,0))
+Copying records from YUPTTW - Navmesh Overhaul.esp
+Copying [CELL:000E1AAF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -18,-2)
+Copying CrimsonCaravanBarracks02 "Caravaneer Barracks" [CELL:000F3BDC]
+Copying NellisHangar1 "Hangar" [CELL:000FFCAF]
+Copying [REFR:00100DFE] (places RCSmDoorLoadL "Door" [DOOR:060A9CD3] in GRUP Cell Persistent Children of NellisHangar1 "Hangar" [CELL:000FFCAF])
+Copying [REFR:00100DFF] (places RCSmDoorLoadL "Door" [DOOR:060A9CD3] in GRUP Cell Persistent Children of NellisHangar1 "Hangar" [CELL:000FFCAF])
+Copying NellisHangar2 "Mess Hall & Munitions Storage" [CELL:00105238]
+Copying [REFR:00105487] (places RCSmDoorLoadL "Door" [DOOR:060A9CD3] in GRUP Cell Persistent Children of NellisHangar2 "Mess Hall & Munitions Storage" [CELL:00105238])
+Copying [REFR:00105488] (places RCSmDoorLoadL "Door" [DOOR:060A9CD3] in GRUP Cell Persistent Children of NellisHangar2 "Mess Hall & Munitions Storage" [CELL:00105238])
+Copying NellisHangar1b "Hangar" [CELL:00108CBA]
+Copying [REFR:00108CBC] (places RCSmDoorLoadL "Door" [DOOR:060A9CD3] in GRUP Cell Persistent Children of NellisHangar1b "Hangar" [CELL:00108CBA])
+Copying [REFR:00108CBD] (places RCSmDoorLoadL "Door" [DOOR:060A9CD3] in GRUP Cell Persistent Children of NellisHangar1b "Hangar" [CELL:00108CBA])
+Copying NellisHangar1bDoor1 [REFR:001093DB] (places RCSmDoorLoadL "Door" [DOOR:060A9CD3] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at 8,35)
+Copying [NAVM:0010AED5] (for [CELL:000E1AAF] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726] at -18,-2))
+Copying FreesideNorthWorld "Freeside" [WRLD:0012D94D]
+Copying FreesideTrainStation [CELL:0012DA23] (in FreesideNorthWorld "Freeside" [WRLD:0012D94D] at -2,1)
+Copying [CELL:0012DA24] (in FreesideNorthWorld "Freeside" [WRLD:0012D94D] at -2,0)
+Copying [NAVM:0012E373] (for [CELL:0012DA24] (in FreesideNorthWorld "Freeside" [WRLD:0012D94D] at -2,0))
+Copying [NAVM:0012E374] (for [CELL:0012DA24] (in FreesideNorthWorld "Freeside" [WRLD:0012D94D] at -2,0))
+Copying [REFR:00158428] (places OffDoorMetalDoor01EXTERIORSafehouse "Door" [DOOR:0D005605] in GRUP Cell Persistent Children of [CELL:000846EA] (in WastelandNV "Mojave Wasteland" [WRLD:000DA726]) at -18,29)
+Copying [NAVM:001657E3] (for FreesideTrainStation [CELL:0012DA23] (in FreesideNorthWorld "Freeside" [WRLD:0012D94D] at -2,1))
+Copying HooverDamIntTower03Interior "Hoover Dam Tower" [CELL:001699F5]
+Copying HooverDamIntTower02Interior "Hoover Dam Tower" [CELL:001699F6]
+Copying [NAVM:00177094] (for CrimsonCaravanBarracks02 "Caravaneer Barracks" [CELL:000F3BDC])
+Copying [NAVM:0017B71F] (for FreesideTrainStation [CELL:0012DA23] (in FreesideNorthWorld "Freeside" [WRLD:0012D94D] at -2,1))
+
+Handling asset files...
+============================================================
+Disabling merged plugins in plugins.txt
+
+Clobbering merge masters...
+============================================================
+Removing master YUPTTW - Navmesh Overhaul.esp
+Removing master Trooper's Uncut Merge - Navmesh Overhaul.esp
+Removing master Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Removing master Trooper's Uncut Merge - Mojave Scenery Overhaul.esp
+Removing master TGMIO - Navmesh Overhaul.esp
+Removing master DC Anniversary Navmesh Fixes.esp
+Removing master DC Anniversary - TGDCIO.esp
+Removing master Real Open Strip - Navmesh Overhaul.esp
+Removing master Open Strip Monorail- Navmesh Overhaul.esp
+Removing master Open Strip Monorail - TGMIO - Navmesh Overhaul.esp
+Removing master Lively 188 - Navmesh Overhaul.esp
+Removing master Lively 188 - Mojave Scenery Overhaul.esp
+Removing master Lively 188 - Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Removing master Lively 188 - Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp
+Removing master NV Interiors Re-Remastered - Navmesh Fixes.esp
+Removing master NV Interiors Re-Remastered - Navmesh Overhaul.esp
+Removing master Trooper's Uncut Merge - NV Interiors Re-Remastered.esp
+Removing master NV Interiors Re-Remastered - Mojave Scenery Overhaul.esp
+Removing master NV Interiors Re-Remastered - Mojave Scenery Overhaul - Trooper's Uncut Merge.esp
+Removing master NV Interiors Re-Remastered - Mojave Merchants and Desert Dealers.esp
+Removing master Another Interior Mod - TTW.esp
+Removing master Another Interior Mod - DC Anniversary.esp
+Removing master New Hoover Dam - Navmesh Overhaul.esp
+Removing master Vikki and Vance Improvements - Navmesh Overhaul.esp
+Removing master Dry Wells Reloaded Navmesh Fixes.esp
+Removing master Long 15 Reloaded - Navmesh Overhaul.esp
+Removing master Zion Trail NV - Mojave Scenery Overhaul.esp
+Removing master Mojave Archive - Navmesh Overhaul.esp
+Removing master Mojave Archive - Mojave Scenery Overhaul.esp
+Removing master DM's Great Khans Culture - Mojave Scenery Overhaul.esp
+Removing master Mojave Merchants and Desert Dealers - Navmesh Overhaul.esp
+Removing master Mojave Merchants and Desert Dealers - Trooper's Uncut Merge.esp
+Removing master Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp
+Removing master Fixer Upper - Navmesh Overhaul.esp
+Removing master Fixer Upper - Mojave Scenery Overhaul.esp
+Removing master Haunted Casino - Navmesh Overhaul.esp
+Removing master Trooper's Uncut Merge - Haunted Casino.esp
+Removing master Race to the Bottom - Trooper's Uncut Merge.esp
+Removing master Race to the Bottom - Mojave Scenery Overhaul.esp
+Removing master Suspicious Minds - Navmesh Overhaul.esp
+Removing master Suspicious Minds - Mojave Scenery Overhaul.esp
+Removing master Suspicious Minds - Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Removing master Metro Cars - Navmesh Fixes.esp
+
+Saving merge files...
+============================================================
+Saving merged plugin
+Saving additional merge data
+Unloading plugins
+Unloading WAG-Navmesh-2026-12.esp
+Unloading Metro Cars - Navmesh Fixes.esp
+Unloading Suspicious Minds - Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Unloading Suspicious Minds - Mojave Scenery Overhaul.esp
+Unloading Suspicious Minds - Navmesh Overhaul.esp
+Unloading Race to the Bottom - Mojave Scenery Overhaul.esp
+Unloading Race to the Bottom - Trooper's Uncut Merge.esp
+Unloading Trooper's Uncut Merge - Haunted Casino.esp
+Unloading Haunted Casino - Navmesh Overhaul.esp
+Unloading Fixer Upper - Mojave Scenery Overhaul.esp
+Unloading Fixer Upper - Navmesh Overhaul.esp
+Unloading Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp
+Unloading Mojave Merchants and Desert Dealers - Trooper's Uncut Merge.esp
+Unloading Mojave Merchants and Desert Dealers - Navmesh Overhaul.esp
+Unloading DM's Great Khans Culture - Mojave Scenery Overhaul.esp
+Unloading Mojave Archive - Mojave Scenery Overhaul.esp
+Unloading Mojave Archive - Navmesh Overhaul.esp
+Unloading Zion Trail NV - Mojave Scenery Overhaul.esp
+Unloading Long 15 Reloaded - Navmesh Overhaul.esp
+Unloading Dry Wells Reloaded Navmesh Fixes.esp
+Unloading Vikki and Vance Improvements - Navmesh Overhaul.esp
+Unloading New Hoover Dam - Navmesh Overhaul.esp
+Unloading Another Interior Mod - DC Anniversary.esp
+Unloading Another Interior Mod - TTW.esp
+Unloading NV Interiors Re-Remastered - Mojave Merchants and Desert Dealers.esp
+Unloading NV Interiors Re-Remastered - Mojave Scenery Overhaul - Trooper's Uncut Merge.esp
+Unloading NV Interiors Re-Remastered - Mojave Scenery Overhaul.esp
+Unloading Trooper's Uncut Merge - NV Interiors Re-Remastered.esp
+Unloading NV Interiors Re-Remastered - Navmesh Overhaul.esp
+Unloading NV Interiors Re-Remastered - Navmesh Fixes.esp
+Unloading Lively 188 - Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp
+Unloading Lively 188 - Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Unloading Lively 188 - Mojave Scenery Overhaul.esp
+Unloading Lively 188 - Navmesh Overhaul.esp
+Unloading Open Strip Monorail - TGMIO - Navmesh Overhaul.esp
+Unloading Open Strip Monorail- Navmesh Overhaul.esp
+Unloading Real Open Strip - Navmesh Overhaul.esp
+Unloading DC Anniversary - TGDCIO.esp
+Unloading DC Anniversary Navmesh Fixes.esp
+Unloading TGMIO - Navmesh Overhaul.esp
+Unloading Trooper's Uncut Merge - Mojave Scenery Overhaul.esp
+Unloading Mojave Scenery Overhaul - Navmesh Overhaul.esp
+Unloading Trooper's Uncut Merge - Navmesh Overhaul.esp
+Unloading YUPTTW - Navmesh Overhaul.esp
+Unloading TGMIO.esm
+Unloading Lively 188.esm
+Unloading AnotherInteriorMod.esm
+Unloading DryWellsReloaded.esm
+Unloading DMsGreatKhansCulture.esm
+Unloading DCAnniversary.esm
+Unloading Haunted Casino.esm
+Unloading MetroCars.esp
+Unloading NavmeshOverhaul.esm
+Unloading Trooper Uncut.esm
+Unloading ZionTrail-NV.esp
+Unloading ZionTrail.esm
+Unloading TGDCIO.esm
+Unloading d20Strip.esm
+Unloading MojaveArchive.esm
+Unloading NVInteriors_Core.esm
+Unloading Vikki and Vance Improvements.esm
+Unloading NewHooverDam.esm
+Unloading Mojave Scenery Overhaul.esm
+Unloading OpenStripMonorailTTW.esm
+Unloading RaceToTheBottom.esm
+Unloading FixerUpper.esp
+Unloading SuspiciousMinds.esm
+Unloading MMDD.esm
+Unloading Long15Reloaded.esm
+Unloading YUPTTW.esm
+Unloading TaleOfTwoWastelands.esm
+Unloading Zeta.esm
+Unloading PointLookout.esm
+Unloading BrokenSteel.esm
+Unloading ThePitt.esm
+Unloading Anchorage.esm
+Unloading Fallout3.esm
+Unloading GunRunnersArsenal.esm
+Unloading LonesomeRoad.esm
+Unloading OldWorldBlues.esm
+Unloading HonestHearts.esm
+Unloading DeadMoney.esm
+Unloading FalloutNV.Hardcoded.dat
+Unloading FalloutNV.esm
+Completed merge WAG-Navmesh-2026-12.
+
+Session terminated at Tue Dec 15 2026 11:34:53 GMT-0500 (Eastern Standard Time)
+================================================================================
+
+
