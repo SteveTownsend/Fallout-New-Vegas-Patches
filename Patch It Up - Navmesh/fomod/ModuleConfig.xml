@@ -1,0 +1,945 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with XIMOD Architect 2.3.0 [https://www.nexusmods.com/site/mods/2141] -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Patch It Up - Navmesh</moduleName>
+	<moduleImage path="charlie-day.jpg"/>
+	<installSteps order="Explicit">
+		<installStep name="Wasteland Adventure Guide">
+			<optionalFileGroups>
+				<group name="Foundational" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="YUPTTW - Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="YUPTTW - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="YUPTTW.esm" state="Active"/>
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Trooper&apos;s Uncut Merge  - Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="Trooper&apos;s Uncut Merge - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="Trooper Uncut.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Mojave Scenery Overhaul - Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="Mojave Scenery Overhaul - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Trooper&apos;s Uncut Merge - Mojave Scenery Overhaul">
+							<description></description>
+							<files>
+								<file source="Trooper&apos;s Uncut Merge - Mojave Scenery Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Trooper Uncut.esm" state="Active"/>
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="DC Anniversary" type="SelectAtMostOne">
+					<plugins order="Explicit">
+						<plugin name="Fixes">
+							<description></description>
+							<files>
+								<file source="DC Anniversary Navmesh Fixes.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DCAnniversary.esm" state="Active"/>
+												<fileDependency file="TGDCIO.esm" state="Missing"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="The Great DC Interior Overhaul">
+							<description></description>
+							<files>
+								<file source="DC Anniversary - TGDCIO.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="TGDCIO.esm" state="Active"/>
+												<fileDependency file="DCAnniversary.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Interiors" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="The Great Mojave Interior Overhaul - Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="TGMIO - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="TGMIO.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="NV Interiors Re-Remastered - Fixes">
+							<description></description>
+							<files>
+								<file source="NV Interiors Re-Remastered - Navmesh Fixes.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NVInteriors_Core.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="NV Interiors Re-Remastered - Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="NV Interiors Re-Remastered - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="NVInteriors_Core.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="NV Interiors Re-Remastered - Trooper&apos;s Uncut Merge">
+							<description></description>
+							<files>
+								<file source="Trooper&apos;s Uncut Merge - NV Interiors Re-Remastered.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Trooper Uncut.esm" state="Active"/>
+												<fileDependency file="NVInteriors_Core.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="NV Interiors Re-Remastered - Mojave Scenery Overhaul">
+							<description></description>
+							<files>
+								<file source="NV Interiors Re-Remastered - Mojave Scenery Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NVInteriors_Core.esm" state="Active"/>
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="NV Interiors Re-Remastered - Mojave Scenery Overhaul - Trooper&apos;s Uncut Merge">
+							<description></description>
+							<files>
+								<file source="NV Interiors Re-Remastered - Mojave Scenery Overhaul - Trooper&apos;s Uncut Merge.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Trooper Uncut.esm" state="Active"/>
+												<fileDependency file="NVInteriors_Core.esm" state="Active"/>
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="NV Interiors Re-Remastered - Mojave Merchants and Desert Dealers">
+							<description></description>
+							<files>
+								<file source="NV Interiors Re-Remastered - Mojave Merchants and Desert Dealers.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NVInteriors_Core.esm" state="Active"/>
+												<fileDependency file="MMDD.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="The Strip" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Real Open Strip - Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="Real Open Strip - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="d20Strip.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Open Strip Monorail - Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="Open Strip Monorail - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="OpenStripMonorailTTW.esm" state="Active"/>
+												<fileDependency file="TGMIO.esm" state="Missing"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Open Strip Monorail - The Great Mojave Interior Overhaul - Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="Open Strip Monorail - TGMIO - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="TGMIO.esm" state="Active"/>
+												<fileDependency file="OpenStripMonorailTTW.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Lively 188 and Foundational" type="SelectAtMostOne">
+					<plugins order="Explicit">
+						<plugin name="Lively 188 - Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="Lively 188 - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="Lively 188.esm" state="Active"/>
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Missing"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Lively 188 - Mojave Scenery Overhaul">
+							<description></description>
+							<files>
+								<file source="Lively 188 - Mojave Scenery Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Lively 188.esm" state="Active"/>
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Active"/>
+												<fileDependency file="NavmeshOverhaul.esm" state="Missing"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Lively 188 - Mojave Scenery Overhaul - Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="Lively 188 - Mojave Scenery Overhaul - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="Lively 188.esm" state="Active"/>
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Location Overhauls" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Lively 188 - Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul">
+							<description></description>
+							<files>
+								<file source="Lively 188 - Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Lively 188.esm" state="Active"/>
+												<fileDependency file="MMDD.esm" state="Active"/>
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Vikki and Vance Improvements - Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="Vikki and Vance Improvements - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="Vikki and Vance Improvements.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="New Hoover Dam - Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="New Hoover Dam - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="NewHooverDam.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="New Lands" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Dry Wells Fixes">
+							<description></description>
+							<files>
+								<file source="Dry Wells Reloaded Navmesh Fixes.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DryWellsReloaded.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Long 15 Reloaded - Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="Long 15 Reloaded - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="Long15Reloaded.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Zion Trail - Mojave Scenery Overhaul">
+							<description></description>
+							<files>
+								<file source="Zion Trail NV - Mojave Scenery Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="ZionTrail.esm" state="Active"/>
+												<fileDependency file="ZionTrail-NV.esp" state="Active"/>
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Mojave Archive" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="Mojave Archive - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="MojaveArchive.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Mojave Scenery Overhaul">
+							<description></description>
+							<files>
+								<file source="Mojave Archive - Mojave Scenery Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Active"/>
+												<fileDependency file="MojaveArchive.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="DM&apos;s Great Khans Culture" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Mojave Scenery Overhaul">
+							<description></description>
+							<files>
+								<file source="DM&apos;s Great Khans Culture - Mojave Scenery Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DMsGreatKhansCulture.esm" state="Active"/>
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Mojave Merchants and Desert Dealers" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="Mojave Merchants and Desert Dealers - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="MMDD.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Trooper&apos;s Uncut Merge">
+							<description></description>
+							<files>
+								<file source="Mojave Merchants and Desert Dealers - Trooper&apos;s Uncut Merge.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Trooper Uncut.esm" state="Active"/>
+												<fileDependency file="MMDD.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Mojave Scenery Overhaul">
+							<description></description>
+							<files>
+								<file source="Mojave Merchants and Desert Dealers - Mojave Scenery Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="MMDD.esm" state="Active"/>
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Fixer Upper" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="Fixer Upper - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="FixerUpper.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Mojave Scenery Overhaul">
+							<description></description>
+							<files>
+								<file source="Fixer Upper - Mojave Scenery Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Active"/>
+												<fileDependency file="FixerUpper.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Haunted Casino" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Navmesh Overhaul">
+							<description></description>
+							<files>
+								<file source="Haunted Casino - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="Haunted Casino.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Trooper&apos;s Uncut Merge">
+							<description></description>
+							<files>
+								<file source="Trooper&apos;s Uncut Merge - Haunted Casino.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Trooper Uncut.esm" state="Active"/>
+												<fileDependency file="Haunted Casino.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Race to the Bottom" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Trooper&apos;s Uncut Merge">
+							<description></description>
+							<files>
+								<file source="Race to the Bottom - Trooper&apos;s Uncut Merge.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Trooper Uncut.esm" state="Active"/>
+												<fileDependency file="RaceToTheBottom.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Mojave Scenery Overhaul">
+							<description></description>
+							<files>
+								<file source="Race to the Bottom - Mojave Scenery Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Active"/>
+												<fileDependency file="RaceToTheBottom.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Suspicious Minds" type="SelectAtMostOne">
+					<plugins order="Explicit">
+						<plugin name="Navmesh Overhaul">
+							<description>Navmesh Overhaul only</description>
+							<files>
+								<file source="Suspicious Minds - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="SuspiciousMinds.esm" state="Active"/>
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Inactive"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Mojave Scenery Overhaul">
+							<description>Mojave Scenery Overnhaul only</description>
+							<files>
+								<file source="Suspicious Minds - Mojave Scenery Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Active"/>
+												<fileDependency file="NavmeshOverhaul.esm" state="Inactive"/>
+												<fileDependency file="SuspiciousMinds.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Navmesh Overhaul and Mojave Scenery Overhaul">
+							<description></description>
+							<files>
+								<file source="Suspicious Minds - Mojave Scenery Overhaul - Navmesh Overhaul.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="NavmeshOverhaul.esm" state="Active"/>
+												<fileDependency file="SuspiciousMinds.esm" state="Active"/>
+												<fileDependency file="Mojave Scenery Overhaul.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Metro Cars" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Navmesh Fixes">
+							<description>Fixes discrepancies in the mod&apos;s plugin</description>
+							<files>
+								<file source="Metro Cars - Navmesh Fixes.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="MetroCars.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Another Interior Mod" type="SelectAtMostOne">
+					<plugins order="Explicit">
+						<plugin name="TTW">
+							<description></description>
+							<files>
+								<file source="Another Interior Mod - TTW.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="TaleOfTwoWastelands.esm" state="Active"/>
+												<fileDependency file="AnotherInteriorMod.esm" state="Active"/>
+												<fileDependency file="DCAnniversary.esm" state="Missing"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="DC Anniversary">
+							<description></description>
+							<files>
+								<file source="Another Interior Mod - DC Anniversary.esp" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DCAnniversary.esm" state="Active"/>
+												<fileDependency file="AnotherInteriorMod.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>
